@@ -6,12 +6,15 @@ public class RodSwing : MonoBehaviour
    private bool isSwinging = false;
    private int strength = 0;
    private int maxStrength = 100;
-   private int rodAngle = 0;
+   private float rodAngle = 0f;
+    private GameObject hook; 
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-    
+        hook = GameObject.FindWithTag("Hook");
+
     }
 
     // Update is called once per frame
@@ -21,12 +24,12 @@ public class RodSwing : MonoBehaviour
         {
             isSwinging = true;
             strength++;
-            rodAngle++;
+            rodAngle+=60f * Time.deltaTime;
         }
         else if (isSwinging && Input.GetKey(KeyCode.Space))
         {
             strength++;
-            rodAngle++;
+            rodAngle+=60f * Time.deltaTime;
         }
 
         else if (isSwinging && Input.GetKeyUp(KeyCode.Space))
@@ -43,6 +46,8 @@ public class RodSwing : MonoBehaviour
         {
             rodAngle = 90;
         }
+
+        transform.localEulerAngles = new Vector3(0, 0, rodAngle);
     }
 
     void Cast()
