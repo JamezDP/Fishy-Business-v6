@@ -7996,8 +7996,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   maxYVel: 20
-  pullMagnitude: 50
-  gravity: 5
+  pullMagnitude: 35
+  gravity: 8
   hookHomeRadius: 1
   camera: {fileID: 519420028}
   hookHome: {fileID: 2138701460}
@@ -8138,8 +8138,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7765255b4411f48109cebf5237030381, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RodSwing
-  maxStrength: 100
-  strengthToVelocityMultiplier: 0.7
+  maxStrength: 200
+  strengthToVelocityMultiplier: 0.5
   gravity: 50
   hook: {fileID: 1694883952}
 --- !u!1 &1759052871
