@@ -6,7 +6,7 @@ using Random = UnityEngine.Random;
 
 
 public class FishAI : MonoBehaviour {
-    private enum fishState {
+    public enum fishState {
         patrol, 
         chase,
         home,
@@ -18,7 +18,7 @@ public class FishAI : MonoBehaviour {
     private float fishY;
 
     public FishData fish;
-    private fishState state;
+    public fishState state;
     private int fishDepth;
     private GameObject hook; 
     [SerializeField] private Transform FishMouth;
@@ -77,7 +77,7 @@ public class FishAI : MonoBehaviour {
     private void fishMove() {
         if (state != fishState.hooked) {
             if (state == fishState.patrol) {
-                if ((Random.Range(0, 100) < fish.patrolDirChangeProb && (Time.time - lastDirChangeTime) > fish.patrolDirChangeMinTime) || ((Time.time - lastDirChangeTime) > fish.patrolDirChangeMaxTime)) {
+                if ((Random.Range(0, 10000) < fish.patrolDirChangeProb && (Time.time - lastDirChangeTime) > fish.patrolDirChangeMinTime) || ((Time.time - lastDirChangeTime) > fish.patrolDirChangeMaxTime)) {
                     lastDirChangeTime = Time.time;
                     fishMagnitude = fish.moveSpeed;
                     if (Random.Range(0, 100) < fish.patrolDirXChangeProb) {
@@ -129,6 +129,10 @@ public class FishAI : MonoBehaviour {
                 fishSpriteRenderer.flipX = true;
             } else {
                 fishSpriteRenderer.flipX = false;
+            }
+            if (-fishY < fish.maxDepth)
+            {
+                yVel = -Mathf.Abs(yVel);
             }
             transform.position += new Vector3(xVel, yVel, 0) * Time.deltaTime;
         }
