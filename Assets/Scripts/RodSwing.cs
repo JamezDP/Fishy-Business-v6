@@ -54,5 +54,6 @@ public class RodSwing : MonoBehaviour
         readyToCast = false;
         strength = 0;
         rodAngle = 0;
+        
     }
 }

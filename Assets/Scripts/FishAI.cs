@@ -47,10 +47,9 @@ public class FishAI : MonoBehaviour {
 
     private void fishStateUpdate() {
         if (!(state == fishState.hooked)) {
-            if (transform.parent != null) {
                 fishX = transform.position.x;
                 fishY = transform.position.y;
-            }
+            
 
             float dist_mouth = (FishMouth.position - hook.transform.position).magnitude;
             float dist_fish = (transform.position - hook.transform.position).magnitude;
