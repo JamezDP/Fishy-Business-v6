@@ -3173,7 +3173,7 @@ GameObject:
   - component: {fileID: 990529297}
   m_Layer: 0
   m_Name: FishMouth
-  m_TagString: Untagged
+  m_TagString: FishMouth
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4233,6 +4233,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f969f1ec2d03340dab37f477dd298afa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  fish: {fileID: 0}
+  FishMouth: {fileID: 990529296}
+--- !u!114 &1239816424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1239816422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c53850590e20643789b43d3b8e4ad101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
   fishName: fih
   sizeY: 1
   sizeXMultiplier: 1
@@ -4255,20 +4269,6 @@ MonoBehaviour:
   hookRadius: 1
   normalDepthMin: 1
   normalDepthMax: 2
---- !u!114 &1239816424
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1239816422}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c53850590e20643789b43d3b8e4ad101, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  fish: {fileID: 1239816423}
-  FishMouth: {fileID: 990529296}
 --- !u!4 &1239816425
 Transform:
   m_ObjectHideFlags: 0
