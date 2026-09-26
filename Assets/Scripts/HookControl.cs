@@ -41,7 +41,7 @@ public class HookControl : MonoBehaviour
             {
                 yVel = 0f;
                 transform.position = hookHome.transform.position;
-                GameManager.Instance.currentState = GameManager.gameState.casting;
+                GameManager.Instance.currentState = GameManager.gameState.idle;
             }
                        
 

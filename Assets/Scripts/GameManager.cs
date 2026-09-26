@@ -4,6 +4,7 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
     public enum gameState {
+        idle,
         casting,
         selling,
         fishing
@@ -13,7 +14,7 @@ public class GameManager : MonoBehaviour
 
     private void Awake()
     {
-        currentState = gameState.casting;
+        currentState = gameState.idle;
         Instance = this;
     }
 

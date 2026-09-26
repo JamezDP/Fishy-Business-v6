@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class RodSwing : MonoBehaviour
 {
-    private bool isSwinging = false;
     private int strength = 0;
     public int maxStrength = 100;
     private float rodAngle = 0f;
@@ -36,24 +35,22 @@ public class RodSwing : MonoBehaviour
             }
         } else
         {
-            if (!isSwinging && GameManager.Instance.currentState == GameManager.gameState.casting && Input.GetKeyDown(KeyCode.Space))
+            if (GameManager.Instance.currentState == GameManager.gameState.idle && Input.GetKeyDown(KeyCode.Space))
             {
-                isSwinging = true;
+                GameManager.Instance.currentState = GameManager.gameState.casting;
                 strength++;
                 rodAngle+=60f * Time.deltaTime;
             }
-            else if (isSwinging && Input.GetKey(KeyCode.Space))
+            else if (GameManager.Instance.currentState == GameManager.gameState.casting && Input.GetKey(KeyCode.Space))
             {
                 strength++;
                 rodAngle+=60f * Time.deltaTime;
             }
-            else if (isSwinging && Input.GetKeyUp(KeyCode.Space))
+            else if (GameManager.Instance.currentState == GameManager.gameState.casting && Input.GetKeyUp(KeyCode.Space))
             {
                 rodAngle = 0;
                 midAir = true;
-                yVel = strength * strengthToVelocityMultiplier;
-                isSwinging = false;
-                
+                yVel = strength * strengthToVelocityMultiplier;                
             }
         }
 

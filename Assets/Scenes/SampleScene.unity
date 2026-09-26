@@ -291,6 +291,9 @@ MonoBehaviour:
   weight: 1
   value: 1
   rarity: 1
+  baitLevel: 2
+  minBaitLevel: 1
+  maxBaitLevel: 1
   moveSpeed: 10
   chaseSpeedMult: 1.2
   returnSpeedMult: 1
@@ -425,8 +428,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 34590721}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.54, y: 1.46, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1.8699951, y: 0.710001, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1105,6 +1108,9 @@ MonoBehaviour:
   weight: 1
   value: 1
   rarity: 1
+  baitLevel: 2
+  minBaitLevel: 1
+  maxBaitLevel: 1
   moveSpeed: 10
   chaseSpeedMult: 1.2
   returnSpeedMult: 1
@@ -2238,6 +2244,9 @@ MonoBehaviour:
   weight: 1
   value: 1
   rarity: 1
+  baitLevel: 2
+  minBaitLevel: 1
+  maxBaitLevel: 1
   moveSpeed: 10
   chaseSpeedMult: 1.2
   returnSpeedMult: 1
@@ -2324,6 +2333,9 @@ MonoBehaviour:
   weight: 1
   value: 1
   rarity: 1
+  baitLevel: 2
+  minBaitLevel: 1
+  maxBaitLevel: 1
   moveSpeed: 10
   chaseSpeedMult: 1.2
   returnSpeedMult: 1
@@ -2366,7 +2378,7 @@ Transform:
   m_GameObject: {fileID: 601251147}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 82.2, y: -31.4, z: 0}
+  m_LocalPosition: {x: 86.87, y: -30.65, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3313,6 +3325,9 @@ MonoBehaviour:
   weight: 1
   value: 1
   rarity: 1
+  baitLevel: 2
+  minBaitLevel: 1
+  maxBaitLevel: 1
   moveSpeed: 10
   chaseSpeedMult: 1.2
   returnSpeedMult: 1
@@ -3581,6 +3596,9 @@ MonoBehaviour:
   weight: 1
   value: 1
   rarity: 1
+  baitLevel: 2
+  minBaitLevel: 1
+  maxBaitLevel: 1
   moveSpeed: 10
   chaseSpeedMult: 1.2
   returnSpeedMult: 1
@@ -3623,7 +3641,7 @@ Transform:
   m_GameObject: {fileID: 845350591}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 252.4, y: -84.4, z: 0}
+  m_LocalPosition: {x: 238.91, y: -70.24, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4385,7 +4403,7 @@ Transform:
   m_GameObject: {fileID: 990529295}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.22022152, y: -0.21230793, z: 0}
+  m_LocalPosition: {x: -4.4497833, y: -0.9623089, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4759,6 +4777,9 @@ MonoBehaviour:
   weight: 1
   value: 1
   rarity: 1
+  baitLevel: 2
+  minBaitLevel: 1
+  maxBaitLevel: 1
   moveSpeed: 10
   chaseSpeedMult: 1.2
   returnSpeedMult: 1
@@ -8997,6 +9018,9 @@ MonoBehaviour:
   weight: 1
   value: 1
   rarity: 1
+  baitLevel: 2
+  minBaitLevel: 1
+  maxBaitLevel: 1
   moveSpeed: 10
   chaseSpeedMult: 1.2
   returnSpeedMult: 1

@@ -9,6 +9,9 @@ public class FishData : MonoBehaviour {
     public float weight = 1f;
     public int value = 1;
     public int rarity = 1;
+    public int baitLevel = 2;
+    public int minBaitLevel = 1;
+    public int maxBaitLevel = 1;
 
     // related to AI
     public float moveSpeed = 10f;
