@@ -1,35 +1,141 @@
 using UnityEngine;
 
-public class FishData : MonoBehaviour {
-    public string fishName = "fih";
+using System;   
+using Random = UnityEngine.Random;
 
-    // not used by fish
-    public float sizeY = 1f;
-    public float sizeXMultiplier = 1f;
-    public float weight = 1f;
-    public int value = 1;
-    public int rarity = 1;
 
-    // related to AI
-    public float moveSpeed = 1f;
-    public float chaseSpeedMult = 1f;
-    public float returnSpeedMult = 1f;
+public class FishAI : MonoBehaviour {
+    private enum fishState {
+        patrol, 
+        chase,
+        home,
+        hooked
+    }
 
-    public int patrolDirChangeProb = 10;
-    public float patrolDirChangeMinTime = 3f; // in seconds btw
-    public float patrolDirChangeMaxTime = 7f; // in seconds btw
-    public int patrolDirXChangeProb = 70;
-    public int patrolDirRange = 20; // has to be even number otherwise bad bad things will happen to you in your sleep
-    public float patrolSpeedDecrease = 1f;
 
-    public int hookDirRange = 200; // also make this even too
-    public float hookAverageFightTime = 3f;
-    public float hookAverageRestTime = 5f;
+    private float fishX;
+    private float fishY;
 
-    public float detectionRadius = 2f;
-    public float hookRadius = 1f;
+    public FishData fish;
+    private fishState state;
+    private int fishDepth;
+    private GameObject hook; 
+    [SerializeField] private Transform FishMouth;
 
-    public float normalDepthMin = 1f;
-    public float normalDepthMax = 2f;
+    private float fishDirection;
+    private float fishMagnitude; 
+
+    private float lastDirChangeTime = 0f;
+
+    private void Start() {
+        fish = GetComponent<FishData>();
+        state = fishState.patrol;
+
+        fishX = transform.position.x;
+        fishY = transform.position.y;
+
+        hook = GameObject.FindWithTag("Hook");
+        
+        fishDirection = Random.Range(0, 360);
+        fishMagnitude = fish.moveSpeed;
+    }
+
+    private void Update() {
+        fishStateUpdate();
+        fishMove();
+    }
+
+    private void fishStateUpdate() {
+        if (!(state == fishState.hooked)) {
+            if (transform.parent != null) {
+                fishX = transform.position.x;
+                fishY = transform.position.y;
+            }
+
+            float dist_mouth = (FishMouth.position - hook.transform.position).magnitude;
+            float dist_fish = (transform.position - hook.transform.position).magnitude;
+
+            if (dist_mouth < fish.hookRadius) {
+                state = fishState.hooked;
+            }
+            else if (dist_fish < fish.detectionRadius) {
+                state = fishState.chase;
+            }
+            else if (fishY > fish.normalDepthMax || fishY < fish.normalDepthMin) {
+                state = fishState.home;
+            } 
+            else {
+                if (state == fishState.home && ((2 * fishMagnitude) < (fish.moveSpeed * fish.returnSpeedMult))) {
+                    state = fishState.patrol;
+                }
+            }
+        }
+    }
+
+    private void fishMove() {
+        if (state == fishState.patrol) {
+            if ((Random.Range(0, 100) < fish.patrolDirChangeProb && (Time.time - lastDirChangeTime) > fish.patrolDirChangeMinTime) || ((Time.time - lastDirChangeTime) > fish.patrolDirChangeMaxTime)) {
+                lastDirChangeTime = Time.time;
+                fishMagnitude = fish.moveSpeed;
+                if (Random.Range(0, 100) < fish.patrolDirXChangeProb) {
+                    if (Mathf.Cos(fishDirection * Mathf.Deg2Rad) > 0) {
+                        fishDirection = Random.Range(0, fish.patrolDirRange) + 180 - (fish.patrolDirRange / 2);
+                    }
+                    else {
+                        fishDirection = Random.Range(0, fish.patrolDirRange / 2);
+                        if (Random.Range(0, 2) == 1) {
+                            fishDirection += 360 - (fish.patrolDirRange / 2);
+                        }
+                    }  
+                }
+                else {
+                    if (Mathf.Cos(fishDirection * Mathf.Deg2Rad) < 0) {
+                        fishDirection = Random.Range(0, fish.patrolDirRange) + 180 - (fish.patrolDirRange / 2);
+                    }
+                    else {
+                        fishDirection = Random.Range(0, fish.patrolDirRange / 2);
+                        if (Random.Range(0, 2) == 1) {
+                            fishDirection += 360 - (fish.patrolDirRange / 2);
+                        }
+                    }  
+                }
+            }
+            fishMagnitude -= fish.patrolSpeedDecrease;
+
+            (float xVel, float yVel) = polarToCartesian(fishDirection, fishMagnitude);
+            transform.position += new Vector3(xVel, yVel, 0) * Time.deltaTime;
+        }
+        else if (state == fishState.chase) {
+            fishDirection = Mathf.Atan2((hook.transform.position - transform.position).y, (hook.transform.position - transform.position).x) * Mathf.Rad2Deg;
+
+            fishMagnitude = fish.moveSpeed * fish.chaseSpeedMult;
+
+            (float xVel, float yVel) = polarToCartesian(fishDirection, fishMagnitude);
+            transform.position += new Vector3(xVel, yVel, 0) * Time.deltaTime;
+        } 
+        else if (state == fishState.home) {
+            if ((Random.Range(0, 100) < fish.patrolDirChangeProb && (Time.time - lastDirChangeTime) > fish.patrolDirChangeMinTime) || ((Time.time -      lastDirChangeTime) > fish.patrolDirChangeMaxTime)) {
+                lastDirChangeTime = Time.time;
+
+                if (fishY > fish.normalDepthMax) {
+                    fishDirection = Random.Range(0, fish.patrolDirRange) + 90 - (fish.patrolDirRange / 2);
+                }
+                else {
+                    fishDirection = Random.Range(0, fish.patrolDirRange) + 270 - (fish.patrolDirRange / 2);
+                }
+                fishMagnitude = fish.moveSpeed * fish.returnSpeedMult;
+
+                (float xVel, float yVel) = polarToCartesian(fishDirection, fishMagnitude);
+                transform.position += new Vector3(xVel, yVel, 0) * Time.deltaTime;
+            }
+        }
+        else {
+            
+        }
+    }
+
+    (float xVel, float yVel) polarToCartesian(float direction, float magnitude) {
+        return (Mathf.Cos(direction * Mathf.Deg2Rad) * magnitude, Mathf.Sin(direction * Mathf.Deg2Rad) * magnitude); 
+    }
+
 }
-
