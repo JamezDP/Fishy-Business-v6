@@ -7,13 +7,12 @@ public class RodSwing : MonoBehaviour
    private int strength = 0;
    private int maxStrength = 100;
    private float rodAngle = 0f;
-    private GameObject hook; 
+    [SerializeField] private GameObject hook;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        hook = GameObject.FindWithTag("Hook");
 
     }
 
