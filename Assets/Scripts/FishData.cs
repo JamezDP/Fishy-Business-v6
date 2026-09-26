@@ -22,6 +22,9 @@ public class FishData : MonoBehaviour {
     public int patrolDirRange = 20; // has to be even number otherwise bad bad things will happen to you in your sleep
     public float patrolSpeedDecrease = 1f;
 
+    public float maxDepth = 80f;
+    public float downDepth = 150f;
+
     public int hookDirRange = 200; // also make this even too
     public float hookAverageFightTime = 3f;
     public float hookAverageRestTime = 5f;
@@ -32,4 +35,3 @@ public class FishData : MonoBehaviour {
     public float normalDepthMin = 1f;
     public float normalDepthMax = 2f;
 }
-

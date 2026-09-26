@@ -1711,6 +1711,8 @@ MonoBehaviour:
   patrolDirXChangeProb: 50
   patrolDirRange: 90
   patrolSpeedDecrease: 2.5
+  maxDepth: 80
+  downDepth: 150
   hookDirRange: 200
   hookAverageFightTime: 3
   hookAverageRestTime: 5
@@ -1732,6 +1734,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishAI
   fish: {fileID: 601251148}
   FishMouth: {fileID: 990529296}
+  fishSpriteRenderer: {fileID: 34590724}
 --- !u!4 &601251150
 Transform:
   m_ObjectHideFlags: 0
