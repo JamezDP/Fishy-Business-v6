@@ -47,9 +47,8 @@ public class FishAI : MonoBehaviour {
 
     private void fishStateUpdate() {
         if (!(state == fishState.hooked)) {
-                fishX = transform.position.x;
-                fishY = transform.position.y;
-            
+            fishX = transform.position.x;
+            fishY = transform.position.y;
 
             float dist_mouth = (FishMouth.position - hook.transform.position).magnitude;
             float dist_fish = (transform.position - hook.transform.position).magnitude;
@@ -60,9 +59,9 @@ public class FishAI : MonoBehaviour {
             else if (dist_fish < fish.detectionRadius) {
                 state = fishState.chase;
             }
-            else if (fishY > fish.normalDepthMax || fishY < fish.normalDepthMin) {
-                state = fishState.home;
-            } 
+            //else if (fishY > fish.normalDepthMax || fishY < fish.normalDepthMin) {
+             //   state = fishState.home;
+            //} 
             else {
                 if (state == fishState.home && ((2 * fishMagnitude) < (fish.moveSpeed * fish.returnSpeedMult))) {
                     state = fishState.patrol;
@@ -99,7 +98,8 @@ public class FishAI : MonoBehaviour {
                     }  
                 }
             }
-            fishMagnitude -= fish.patrolSpeedDecrease;
+
+            fishMagnitude = Mathf.Max(0, fishMagnitude - fish.patrolSpeedDecrease * Time.deltaTime);
 
             (float xVel, float yVel) = polarToCartesian(fishDirection, fishMagnitude);
             transform.position += new Vector3(xVel, yVel, 0) * Time.deltaTime;
@@ -123,10 +123,9 @@ public class FishAI : MonoBehaviour {
                     fishDirection = Random.Range(0, fish.patrolDirRange) + 270 - (fish.patrolDirRange / 2);
                 }
                 fishMagnitude = fish.moveSpeed * fish.returnSpeedMult;
-
-                (float xVel, float yVel) = polarToCartesian(fishDirection, fishMagnitude);
-                transform.position += new Vector3(xVel, yVel, 0) * Time.deltaTime;
             }
+            (float xVel, float yVel) = polarToCartesian(fishDirection, fishMagnitude);
+            transform.position += new Vector3(xVel, yVel, 0) * Time.deltaTime;
         }
         else {
             

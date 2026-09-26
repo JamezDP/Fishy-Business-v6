@@ -2,24 +2,22 @@ using UnityEngine;
 
 public class RodSwing : MonoBehaviour
 {
-    private bool readyToCast = true;
    private bool isSwinging = false;
    private int strength = 0;
-   private int maxStrength = 100;
+   public int maxStrength = 100;
    private float rodAngle = 0f;
-    [SerializeField] private GameObject hook;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-
+        
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (!isSwinging && readyToCast && Input.GetKeyDown(KeyCode.Space))
+        if (!isSwinging && GameManager.Instance.currentState == GameManager.gameState.casting && Input.GetKeyDown(KeyCode.Space))
         {
             isSwinging = true;
             strength++;
@@ -51,9 +49,8 @@ public class RodSwing : MonoBehaviour
 
     void Cast()
     {
-        readyToCast = false;
         strength = 0;
         rodAngle = 0;
-        
+        GameManager.Instance.currentState = GameManager.gameState.fishing;
     }
 }
