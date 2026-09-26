@@ -30,6 +30,7 @@ public class FishData : MonoBehaviour {
     public int hookDirRange = 200; // also make this even too
     public float hookAverageFightTime = 3f;
     public float hookAverageRestTime = 5f;
+    public float fightStrength = 1f;
 
     public float detectionRadius = 50f;
     public float hookRadius = 1f;

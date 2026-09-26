@@ -1,18 +1,17 @@
 
 using UnityEngine;
-
 using System;   
 using Random = UnityEngine.Random;
 
 
-public class FishAI : MonoBehaviour {
+public class FishAI : FishData {
     public enum fishState {
         patrol, 
         chase,
         home,
-        hooked
+        hooked,
+	inactive
     }
-
 
     private float fishX;
     private float fishY;
@@ -126,9 +125,9 @@ public class FishAI : MonoBehaviour {
             }
             (float xVel, float yVel) = polarToCartesian(fishDirection, fishMagnitude);
             if (xVel > 0) {
-                fishSpriteRenderer.flipX = true;
+                transform.localEulerAngles = new Vector3(0f, 180f, 0f);
             } else {
-                fishSpriteRenderer.flipX = false;
+                transform.localEulerAngles = new Vector3(0f, 0f, 0f);
             }
             if (-fishY < fish.maxDepth)
             {
@@ -136,9 +135,19 @@ public class FishAI : MonoBehaviour {
             }
             transform.position += new Vector3(xVel, yVel, 0) * Time.deltaTime;
         }
-        else {
-
+        else if (state == fishState.hooked) {
+	    baitLevel = fish.baitLevel; 
+	    if (state == fishState.hooked) {
+		//Destroy(hook.hookedFish);
+	    }
+	    //GameObject clone = Instantiate(gameObject, hook.transform);
+	    //hook.hookedFish = clone;
+	    //hook.isHooked = true; 
+	    //Destroy(gameObject);
         }
+	else {
+	    // do nothing while its hooked?
+	}
     }
 
     (float xVel, float yVel) polarToCartesian(float direction, float magnitude) {
