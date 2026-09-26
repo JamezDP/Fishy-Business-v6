@@ -2,11 +2,15 @@ using UnityEngine;
 
 public class RodSwing : MonoBehaviour
 {
-   private bool isSwinging = false;
-   private int strength = 0;
-   public int maxStrength = 100;
-   private float rodAngle = 0f;
-
+    private bool isSwinging = false;
+    private int strength = 0;
+    public int maxStrength = 100;
+    private float rodAngle = 0f;
+    private bool midAir = false;
+    public float strengthToVelocityMultiplier = 1f;
+    private float yVel = 0f;
+    public float gravity = 9.81f;
+    [SerializeField] private GameObject hook;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -17,22 +21,40 @@ public class RodSwing : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (!isSwinging && GameManager.Instance.currentState == GameManager.gameState.casting && Input.GetKeyDown(KeyCode.Space))
-        {
-            isSwinging = true;
-            strength++;
-            rodAngle+=60f * Time.deltaTime;
-        }
-        else if (isSwinging && Input.GetKey(KeyCode.Space))
-        {
-            strength++;
-            rodAngle+=60f * Time.deltaTime;
-        }
+        if (midAir)
+        {   
+            yVel -= gravity * Time.deltaTime;
+            Vector3 hookPosition = hook.transform.position;
+            hookPosition += new Vector3(strength * strengthToVelocityMultiplier, yVel, 0) * Time.deltaTime;
+            hook.transform.position = hookPosition;
+            if (hook.transform.position.y < 0)
+            {
+                midAir = false;
+                strength = 0;
+                GameManager.Instance.currentState = GameManager.gameState.fishing;
 
-        else if (isSwinging && Input.GetKeyUp(KeyCode.Space))
+            }
+        } else
         {
-            Cast();
-            isSwinging = false;
+            if (!isSwinging && GameManager.Instance.currentState == GameManager.gameState.casting && Input.GetKeyDown(KeyCode.Space))
+            {
+                isSwinging = true;
+                strength++;
+                rodAngle+=60f * Time.deltaTime;
+            }
+            else if (isSwinging && Input.GetKey(KeyCode.Space))
+            {
+                strength++;
+                rodAngle+=60f * Time.deltaTime;
+            }
+            else if (isSwinging && Input.GetKeyUp(KeyCode.Space))
+            {
+                rodAngle = 0;
+                midAir = true;
+                yVel = strength * strengthToVelocityMultiplier;
+                isSwinging = false;
+                
+            }
         }
 
         if (strength > maxStrength)
@@ -44,13 +66,9 @@ public class RodSwing : MonoBehaviour
             rodAngle = 90;
         }
 
+
         transform.localEulerAngles = new Vector3(0, 0, rodAngle);
+
     }
 
-    void Cast()
-    {
-        strength = 0;
-        rodAngle = 0;
-        GameManager.Instance.currentState = GameManager.gameState.fishing;
-    }
 }
