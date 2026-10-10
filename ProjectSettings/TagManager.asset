@@ -43,6 +43,18 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Parallax 4
+    uniqueID: 2325083441
+    locked: 0
+  - name: Parallax 3
+    uniqueID: 3573759153
+    locked: 0
+  - name: Parallax 2
+    uniqueID: 1652514933
+    locked: 0
+  - name: Parallax 1
+    uniqueID: 3565353025
+    locked: 0
   - name: Background
     uniqueID: 1867833177
     locked: 0

@@ -2,8 +2,8 @@ using UnityEngine;
 
 public class RodSwing : MonoBehaviour
 {
-    private int strength = 0;
-    public int maxStrength = 100;
+    public float strength = 0f;
+    public float maxStrength = 100f;
     private float rodAngle = 0f;
     private bool midAir = false;
     public float strengthToVelocityMultiplier = 1f;
@@ -38,12 +38,12 @@ public class RodSwing : MonoBehaviour
             if (GameManager.Instance.currentState == GameManager.gameState.idle && Input.GetKeyDown(KeyCode.Space))
             {
                 GameManager.Instance.currentState = GameManager.gameState.casting;
-                strength++;
+                strength += Time.deltaTime * 120;
                 rodAngle+=60f * Time.deltaTime;
             }
             else if (GameManager.Instance.currentState == GameManager.gameState.casting && Input.GetKey(KeyCode.Space))
             {
-                strength++;
+                strength += Time.deltaTime * 120;
                 rodAngle+=60f * Time.deltaTime;
             }
             else if (GameManager.Instance.currentState == GameManager.gameState.casting && Input.GetKeyUp(KeyCode.Space))
