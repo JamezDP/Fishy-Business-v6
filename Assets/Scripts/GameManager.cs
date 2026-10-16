@@ -7,7 +7,8 @@ public class GameManager : MonoBehaviour
         idle,
         casting,
         selling,
-        fishing
+        fishing,
+        title
     }
 
     public gameState currentState;

@@ -12,9 +12,6 @@ public class HookControl : MonoBehaviour
 
     public float hookHomeRadius = 1f;
 
-    private bool isFighting = false;
-    private float lastFightChangeTime = 0f;
-
 
     [SerializeField] private GameObject hookCamera;
     [SerializeField] private GameObject hookHome;
@@ -47,15 +44,9 @@ public class HookControl : MonoBehaviour
         hookedFish.transform.localEulerAngles = new Vector3 (0f, hookedFish.transform.rotation.y, 270f);
 
 
-
-        Fight();
-
         }
 
-
-
             transform.position += new Vector3(0, yVel, 0) * Time.deltaTime;
-
 
         }
 
@@ -71,7 +62,5 @@ public class HookControl : MonoBehaviour
         }
     }
 
-    void Fight() {
-
-    }
+   
 }
