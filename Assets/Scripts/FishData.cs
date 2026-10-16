@@ -23,7 +23,10 @@ public class FishData : MonoBehaviour {
     public int patrolDirXChangeProb = 50;
     public int patrolDirRange = 20; // has to be even number otherwise bad bad things will happen to you in your sleep
     public float patrolSpeedDecrease = 1f;
-    public float maxDepth = 20f;
+    public float minDepth = 20f;
+    public float maxDepth = 280f;
+    public float leftBound = 10f;
+    public float rightBound = 500f;
     public int hookDirRange = 200; // also make this even too
     public float detectionRadius = 50f;
     public float hookRadius = 1f;

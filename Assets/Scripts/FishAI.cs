@@ -20,6 +20,7 @@ public class FishAI : FishData {
     public fishState state;
     private int fishDepth;
     private GameObject hook; 
+    private HookControl hookVar;
     [SerializeField] private Transform FishMouth;
 
     [SerializeField] private SpriteRenderer fishSpriteRenderer;
@@ -36,6 +37,7 @@ public class FishAI : FishData {
         fishY = transform.position.y;
 
         hook = GameObject.FindWithTag("Hook");
+        hookVar = hook.gameObject.GetComponent<HookControl>();
         
         fishDirection = Random.Range(0, 360);
         fishMagnitude = fish.moveSpeed;
@@ -54,11 +56,22 @@ public class FishAI : FishData {
             float dist_mouth = (FishMouth.position - hook.transform.position).magnitude;
             float dist_fish = (transform.position - hook.transform.position).magnitude;
 
-            if (dist_mouth < fish.hookRadius && GameManager.Instance.currentState == GameManager.gameState.fishing) {
-                state = fishState.hooked;
-            }
-            else if (dist_fish < fish.detectionRadius && GameManager.Instance.currentState == GameManager.gameState.fishing) {
-                state = fishState.chase;
+            if (hookVar.baitLevel <= fish.maxBaitLevel && hookVar.baitLevel >= fish.minBaitLevel) {
+                if (dist_mouth < fish.hookRadius && GameManager.Instance.currentState == GameManager.gameState.fishing) {
+                    state = fishState.hooked;
+                    hookVar.baitLevel = fish.baitLevel;
+                    if (hookVar.isHooked) {
+                        Destroy(hookVar.hookedFish);
+                    }
+                    gameObject.transform.parent = hook.transform;
+                    hookVar.hookedFish = gameObject;
+                    hookVar.isHooked = true;
+                    gameObject.transform.localEulerAngles = new Vector3 (0f, gameObject.transform.rotation.y, 270f);
+                    gameObject.transform.localPosition = new Vector3(fishX - FishMouth.position.x, fishY - FishMouth.position.y, 0f);
+                }
+                else if (dist_fish < fish.detectionRadius && GameManager.Instance.currentState == GameManager.gameState.fishing) {
+                    state = fishState.chase;
+                }
             }
             /*
             else if (fishY > fish.normalDepthMax || fishY < fish.normalDepthMin) {
@@ -107,7 +120,6 @@ public class FishAI : FishData {
             }
             else if (state == fishState.chase) {
                 fishDirection = Mathf.Atan2((hook.transform.position - transform.position).y, (hook.transform.position - transform.position).x) * Mathf.Rad2Deg;
-
                 fishMagnitude = fish.moveSpeed * fish.chaseSpeedMult;
             } 
             else {
@@ -124,26 +136,51 @@ public class FishAI : FishData {
                 }
             }
             (float xVel, float yVel) = polarToCartesian(fishDirection, fishMagnitude);
+            
+            if (-fishY < fish.minDepth)
+            {
+                yVel = -Mathf.Abs(yVel);
+            }
+            else if (-fishY > fish.maxDepth)
+            {
+                yVel = Mathf.Abs(yVel);
+            }
+
+            if (fishDirection > 0 && fishDirection < 180) {
+                if (fishX < fish.leftBound)
+                {
+                    xVel = Mathf.Abs(xVel);
+                    fishDirection = 90 - Mathf.Abs(fishDirection - 90);
+                }
+                else if (fishX > fish.rightBound)
+                {
+                    xVel = -Mathf.Abs(xVel);
+                    fishDirection = 90 + Mathf.Abs(fishDirection - 90);
+                }
+            }
+            else if (fishDirection > 180 && fishDirection < 360) {
+                if (fishX < fish.leftBound)
+                {
+                    xVel = Mathf.Abs(xVel);
+                    fishDirection = 270 + Mathf.Abs(fishDirection - 270);
+                }
+                else if (fishX > fish.rightBound)
+                {
+                    xVel = -Mathf.Abs(xVel);
+                    fishDirection = 270 - Mathf.Abs(fishDirection - 270);
+                }
+            }
+
             if (xVel > 0) {
                 transform.localEulerAngles = new Vector3(0f, 180f, 0f);
             } else {
                 transform.localEulerAngles = new Vector3(0f, 0f, 0f);
             }
-            if (-fishY < fish.maxDepth)
-            {
-                yVel = -Mathf.Abs(yVel);
-            }
+
             transform.position += new Vector3(xVel, yVel, 0) * Time.deltaTime;
         }
         else if (state == fishState.hooked) {
-	    baitLevel = fish.baitLevel; 
-	    if (state == fishState.hooked) {
-		//Destroy(hook.hookedFish);
-	    }
-	    //GameObject clone = Instantiate(gameObject, hook.transform);
-	    //hook.hookedFish = clone;
-	    //hook.isHooked = true; 
-	    //Destroy(gameObject);
+            
         }
 	else {
 	    // do nothing while its hooked?

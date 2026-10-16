@@ -12,9 +12,15 @@ public class HookControl : MonoBehaviour
 
     public float hookHomeRadius = 1f;
 
+    public float leftBound = 10f;
+    public float rightBound = 500f;
+    public float bottomBound = -280f;
+
+
 
     [SerializeField] private GameObject hookCamera;
     [SerializeField] private GameObject hookHome;
+    [SerializeField] private LineRenderer lineRenderer;
     public GameObject hookedFish;
 
 
@@ -39,17 +45,9 @@ public class HookControl : MonoBehaviour
                 transform.position = hookHome.transform.position;
                 GameManager.Instance.currentState = GameManager.gameState.idle;
             }
-
-        if (isHooked) {
-        hookedFish.transform.localEulerAngles = new Vector3 (0f, hookedFish.transform.rotation.y, 270f);
-
-
-        }
-
             transform.position += new Vector3(0, yVel, 0) * Time.deltaTime;
-
         }
-
+        lineRenderer.SetPosition(1, gameObject.transform.localPosition);
     }
 
     void Reel()
