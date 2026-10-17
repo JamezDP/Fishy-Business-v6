@@ -3,7 +3,8 @@ using UnityEngine;
 public class HookControl : MonoBehaviour
 {
     public int baitLevel = 1;
-    public bool isHooked = false;
+    public int rodStrength = 2;
+    public bool snapped = false;
 
     private float yVel = 0f;
     public float maxYVel = 20f;
@@ -21,6 +22,10 @@ public class HookControl : MonoBehaviour
     [SerializeField] private GameObject hookCamera;
     [SerializeField] private GameObject hookHome;
     [SerializeField] private LineRenderer lineRenderer;
+    [SerializeField] public GameObject hookSprites;
+
+    [SerializeField] public GameObject shrimp;
+
     public GameObject hookedFish;
 
 
@@ -44,15 +49,36 @@ public class HookControl : MonoBehaviour
                 yVel = 0f;
                 transform.position = hookHome.transform.position;
                 GameManager.Instance.currentState = GameManager.gameState.idle;
+                if (snapped)
+                {
+                    snapped = false;
+                    hookSprites.SetActive(true);
+                    baitLevel = 1;
+                    shrimp.SetActive(true);
+                    hookedFish = shrimp;
+                }
             }
             transform.position += new Vector3(0, yVel, 0) * Time.deltaTime;
+
+            if ((transform.position.x < leftBound || transform.position.y < bottomBound) && !snapped)
+            {
+                snapped = true;
+                baitLevel = -1;
+                if (hookedFish == shrimp) {
+                    hookedFish.SetActive(false);
+                }
+                else {
+                    Destroy(hookedFish);
+                }
+                hookSprites.SetActive(false);
+            }
         }
         lineRenderer.SetPosition(1, gameObject.transform.localPosition);
     }
 
     void Reel()
     {
-        if (Input.GetMouseButton(0))
+        if (Input.GetMouseButton(0) || snapped)
         {
             float direction = Mathf.Atan2(hookHome.transform.position.y - transform.position.y, hookHome.transform.position.x - transform.position.x);
             transform.position += new Vector3(Mathf.Cos(direction), Mathf.Sin(direction), 0) * pullMagnitude * Time.deltaTime;
