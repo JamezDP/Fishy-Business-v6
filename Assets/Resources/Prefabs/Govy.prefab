@@ -26,7 +26,7 @@ Transform:
   m_GameObject: {fileID: 2360903913184257313}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -6.71, y: 0.4, z: 0}
+  m_LocalPosition: {x: -5.6, y: 0.71, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -154,10 +154,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishData
   fishName: Govy
-  fishId: 2
+  fishId: 3
   value: 1
   baitLevel: 2
-  spawnerMax: 10
+  spawnerMax: 6
   spawnerProb: 2
   moveSpeed: 10
   chaseSpeedMult: 1.2
@@ -170,13 +170,13 @@ MonoBehaviour:
   hardMinDepth: 20
   hardMaxDepth: 280
   hardLeftBound: 10
-  hardRightBound: 500
+  hardRightBound: 800
   chaseRadius: 50
-  hookRadius: 1
+  hookRadius: 5
   normalMinDepth: 20
   normalMaxDepth: 60
-  normalLeftBound: 10
-  normalRightBound: 100
+  normalLeftBound: 15
+  normalRightBound: 400
   minBaitLevel: 1
   maxBaitLevel: 1
 --- !u!1 &8116961109709582070

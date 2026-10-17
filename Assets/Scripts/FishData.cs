@@ -8,7 +8,7 @@ public class FishData : MonoBehaviour {
     public int value = 1;
     public int baitLevel = 2;
     public int spawnerMax = 10;
-    public int spawnerProb = 10;
+    public float spawnerProb = 10f;
 
     // related to AI
     public float moveSpeed = 10f;

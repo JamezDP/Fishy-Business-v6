@@ -63,10 +63,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishData
   fishName: Goby
-  fishId: 0
+  fishId: 1
   value: 1
   baitLevel: 2
-  spawnerMax: 6
+  spawnerMax: 10
   spawnerProb: 2
   moveSpeed: 10
   chaseSpeedMult: 1.2
@@ -78,14 +78,14 @@ MonoBehaviour:
   patrolSpeedDecrease: 2.5
   hardMinDepth: 20
   hardMaxDepth: 280
-  hardLeftBound: 10
-  hardRightBound: 500
+  hardLeftBound: 20
+  hardRightBound: 800
   chaseRadius: 50
-  hookRadius: 1
+  hookRadius: 5
   normalMinDepth: 20
   normalMaxDepth: 60
   normalLeftBound: 10
-  normalRightBound: 100
+  normalRightBound: 300
   minBaitLevel: 1
   maxBaitLevel: 1
 --- !u!1 &2612726998640384646

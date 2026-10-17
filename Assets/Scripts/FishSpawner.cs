@@ -54,7 +54,7 @@ public class FishSpawner : MonoBehaviour
             {
                 if (fishNums[i] < fishDatas[i].spawnerMax)
                 {
-                    if (Random.Range(0, 100) < fishDatas[i].spawnerProb && fishNums[i] < fishDatas[i].spawnerMax)
+                    if (Random.Range(0f, 100f) < fishDatas[i].spawnerProb && fishNums[i] < fishDatas[i].spawnerMax)
                     {
                         SpawnFish(fishDatas[i].gameObject, fishDatas[i]);
                         fishNums[fishDatas[i].fishId] += 1;

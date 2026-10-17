@@ -154,11 +154,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishData
   fishName: Fih
-  fishId: 1
+  fishId: 2
   value: 1
   baitLevel: 2
-  spawnerMax: 10
-  spawnerProb: 100
+  spawnerMax: 8
+  spawnerProb: 2
   moveSpeed: 10
   chaseSpeedMult: 1.2
   patrolDirChangeProb: 2
@@ -169,14 +169,14 @@ MonoBehaviour:
   patrolSpeedDecrease: 2.5
   hardMinDepth: 20
   hardMaxDepth: 280
-  hardLeftBound: 10
-  hardRightBound: 500
+  hardLeftBound: 15
+  hardRightBound: 800
   chaseRadius: 50
   hookRadius: 5
   normalMinDepth: 20
   normalMaxDepth: 60
-  normalLeftBound: 10
-  normalRightBound: 100
+  normalLeftBound: 25
+  normalRightBound: 500
   minBaitLevel: 1
   maxBaitLevel: 1
 --- !u!1 &8076456759171433711
