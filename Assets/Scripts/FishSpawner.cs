@@ -75,13 +75,12 @@ public class FishSpawner : MonoBehaviour
             var cameraWidth = Camera.main.orthographicSize * Camera.main.aspect;
             var cameraHeight = Camera.main.orthographicSize;
 
-            if (spawnX > cameraX - cameraWidth && spawnX < cameraX + cameraWidth &&
-                -spawnY > cameraY - cameraHeight && -spawnY < cameraY + cameraHeight)
+            if (!(spawnX > cameraX - cameraWidth && spawnX < cameraX + cameraWidth &&
+                -spawnY > cameraY - cameraHeight && -spawnY < cameraY + cameraHeight))
             {
-                Instantiate(Fish, new Vector3(spawnX, -spawnY, 0f), Quaternion.identity);
+                        Instantiate(Fish, new Vector3(spawnX, -spawnY, 0f), Quaternion.identity);
             }
         }
-        Instantiate(Fish, new Vector3(spawnX, -spawnY, 0f), Quaternion.identity);
     }
 
 }

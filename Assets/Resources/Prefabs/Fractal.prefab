@@ -63,13 +63,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishData
   fishName: Fractal
-  fishId: 4
+  fishId: 11
   value: 1
   baitLevel: 10
   spawnerMax: 1
   spawnerProb: 0.5
+  minBaitLevel: 5
+  maxBaitLevel: 100
   moveSpeed: 30
   chaseSpeedMult: 1.2
+  chaseRadius: 55
+  hookRadius: 5
   patrolDirChangeProb: 2
   patrolDirChangeMinTime: 3
   patrolDirChangeMaxTime: 7
@@ -80,14 +84,10 @@ MonoBehaviour:
   hardMaxDepth: 250
   hardLeftBound: 65
   hardRightBound: 700
-  chaseRadius: 55
-  hookRadius: 5
   normalMinDepth: 1800
   normalMaxDepth: 2000
   normalLeftBound: 400
   normalRightBound: 600
-  minBaitLevel: 5
-  maxBaitLevel: 100
 --- !u!1 &5256388346947388487
 GameObject:
   m_ObjectHideFlags: 0
@@ -114,7 +114,7 @@ Transform:
   m_GameObject: {fileID: 5256388346947388487}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -7.01, y: 0.3, z: 0}
+  m_LocalPosition: {x: -7.34, y: 0.3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

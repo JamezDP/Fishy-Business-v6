@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: c534f9ab8062c4e59aa5c8f21ae82597
+guid: 199aef0d431e94c959f9fe9d60d1f987
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2068759123161289709
-    second: Super_Rod_0
+      213: 8806585660363920042
+    second: Good_Rod_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Super_Rod_0
+      name: Good_Rod_0
       rect:
         serializedVersion: 2
-        x: 100
-        y: 56
-        width: 1853
-        height: 1843
+        x: 93
+        y: 71
+        width: 1793
+        height: 1887
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: de390e53675b5bc10800000000000000
-      internalID: 2068759123161289709
+      spriteID: aa25a02bff6473a70800000000000000
+      internalID: 8806585660363920042
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Super_Rod_0: 2068759123161289709
+      Good_Rod_0: 8806585660363920042
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

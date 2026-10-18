@@ -15,7 +15,7 @@ public class GameManager : MonoBehaviour
 
     private void Awake()
     {
-        currentState = gameState.idle;
+        currentState = gameState.title;
         Instance = this;
     }
 

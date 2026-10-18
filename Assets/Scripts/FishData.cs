@@ -11,8 +11,12 @@ public class FishData : MonoBehaviour {
     public float spawnerProb = 10f;
 
     // related to AI
+    public int minBaitLevel = 1;
+    public int maxBaitLevel = 1;
     public float moveSpeed = 10f;
     public float chaseSpeedMult = 1f;
+    public float chaseRadius = 50f;
+    public float hookRadius = 1f;
     public int patrolDirChangeProb = 1; 
     public float patrolDirChangeMinTime = 3f; // in seconds btw
     public float patrolDirChangeMaxTime = 7f; // in seconds btw
@@ -23,13 +27,9 @@ public class FishData : MonoBehaviour {
     public float hardMaxDepth = 280f;
     public float hardLeftBound = 10f;
     public float hardRightBound = 500f;
-    public float chaseRadius = 50f;
-    public float hookRadius = 1f;
     public float normalMinDepth = 20f;
     public float normalMaxDepth = 60f;
     public float normalLeftBound = 10f;
     public float normalRightBound = 100f;
-    public int minBaitLevel = 1;
-    public int maxBaitLevel = 1;
-
+    
 }

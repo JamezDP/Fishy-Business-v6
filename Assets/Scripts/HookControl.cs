@@ -86,5 +86,14 @@ public class HookControl : MonoBehaviour
         }
     }
 
+    public void ResetHook()
+    {
+        Destroy(hookedFish);
+        snapped = false;
+        baitLevel = 1;
+        hookSprites.SetActive(true);
+        shrimp.SetActive(true);
+        hookedFish = shrimp;
+    }
    
 }

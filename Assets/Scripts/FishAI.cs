@@ -53,7 +53,6 @@ public class FishAI : MonoBehaviour {
             fishY = transform.position.y;
 
             float dist_mouth = (FishMouth.position - hook.transform.position).magnitude;
-            float dist_fish = (transform.position - hook.transform.position).magnitude;
 
             if (hookVar.baitLevel <= fish.maxBaitLevel && hookVar.baitLevel >= fish.minBaitLevel) {
                 if (dist_mouth < fish.hookRadius && GameManager.Instance.currentState == GameManager.gameState.fishing) {
@@ -86,7 +85,7 @@ public class FishAI : MonoBehaviour {
                         gameObject.transform.localPosition = new Vector3(fishX - FishMouth.position.x, fishY - FishMouth.position.y, 0f);
                     }
                 }
-                else if (dist_fish < fish.chaseRadius && GameManager.Instance.currentState == GameManager.gameState.fishing) {
+                else if (dist_mouth < fish.chaseRadius && GameManager.Instance.currentState == GameManager.gameState.fishing) {
                     state = fishState.chase;
                 }
             }
@@ -136,7 +135,7 @@ public class FishAI : MonoBehaviour {
                 fishMagnitude = Mathf.Max(0, fishMagnitude - fish.patrolSpeedDecrease * Time.deltaTime);
             }
             else if (state == fishState.chase) {
-                fishDirection = Mathf.Atan2((hook.transform.position - transform.position).y, (hook.transform.position - transform.position).x) * Mathf.Rad2Deg;
+                fishDirection = Mathf.Atan2((hook.transform.position - FishMouth.position).y, (hook.transform.position - FishMouth.position).x) * Mathf.Rad2Deg;
                 fishDirection = Mathf.Repeat(fishDirection, 360f);
                 fishMagnitude = fish.moveSpeed * fish.chaseSpeedMult;
             } 

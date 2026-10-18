@@ -1,0 +1,2353 @@
+fileFormatVersion: 2
+guid: 64333a550cd8041d2bb8b61c23c4e879
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4390076324174753450
+    second: Fractal_fih_spritesheet_0
+  - first:
+      213: 7883061600127834709
+    second: Fractal_fih_spritesheet_1
+  - first:
+      213: 8284279721007292610
+    second: Fractal_fih_spritesheet_2
+  - first:
+      213: 2484123548436700722
+    second: Fractal_fih_spritesheet_3
+  - first:
+      213: -7141718569358395703
+    second: Fractal_fih_spritesheet_4
+  - first:
+      213: -3675779435913460855
+    second: Fractal_fih_spritesheet_5
+  - first:
+      213: 1525480921075328822
+    second: Fractal_fih_spritesheet_6
+  - first:
+      213: 790951053223923120
+    second: Fractal_fih_spritesheet_7
+  - first:
+      213: 7373713393880339989
+    second: Fractal_fih_spritesheet_8
+  - first:
+      213: -1016644452497074015
+    second: Fractal_fih_spritesheet_9
+  - first:
+      213: -6335007927886750492
+    second: Fractal_fih_spritesheet_10
+  - first:
+      213: -515342542338365990
+    second: Fractal_fih_spritesheet_11
+  - first:
+      213: -2751065679715350611
+    second: Fractal_fih_spritesheet_12
+  - first:
+      213: 1705896223309944757
+    second: Fractal_fih_spritesheet_13
+  - first:
+      213: 6947340811472561532
+    second: Fractal_fih_spritesheet_14
+  - first:
+      213: -5738018403003998955
+    second: Fractal_fih_spritesheet_15
+  - first:
+      213: 2304931057719570672
+    second: Fractal_fih_spritesheet_16
+  - first:
+      213: 6492940127566556964
+    second: Fractal_fih_spritesheet_17
+  - first:
+      213: -9090246653087522794
+    second: Fractal_fih_spritesheet_18
+  - first:
+      213: -6041723843001793230
+    second: Fractal_fih_spritesheet_19
+  - first:
+      213: -7556978076870621130
+    second: Fractal_fih_spritesheet_20
+  - first:
+      213: -3269220156955524006
+    second: Fractal_fih_spritesheet_21
+  - first:
+      213: 6140361424938310649
+    second: Fractal_fih_spritesheet_22
+  - first:
+      213: 8701291432460156216
+    second: Fractal_fih_spritesheet_23
+  - first:
+      213: -6918697598452333852
+    second: Fractal_fih_spritesheet_24
+  - first:
+      213: -5096022664948344940
+    second: Fractal_fih_spritesheet_25
+  - first:
+      213: -8431408681921680776
+    second: Fractal_fih_spritesheet_26
+  - first:
+      213: 77977166900265956
+    second: Fractal_fih_spritesheet_27
+  - first:
+      213: -4926498271474612508
+    second: Fractal_fih_spritesheet_28
+  - first:
+      213: 7386804132423283489
+    second: Fractal_fih_spritesheet_29
+  - first:
+      213: -8000411557241289640
+    second: Fractal_fih_spritesheet_30
+  - first:
+      213: -6783900209260940927
+    second: Fractal_fih_spritesheet_31
+  - first:
+      213: -6730711370938871116
+    second: Fractal_fih_spritesheet_32
+  - first:
+      213: -4760331824260326200
+    second: Fractal_fih_spritesheet_33
+  - first:
+      213: -8646567690575952169
+    second: Fractal_fih_spritesheet_34
+  - first:
+      213: -5781829158495157124
+    second: Fractal_fih_spritesheet_35
+  - first:
+      213: 2604925870904104510
+    second: Fractal_fih_spritesheet_36
+  - first:
+      213: -1304205986020827965
+    second: Fractal_fih_spritesheet_37
+  - first:
+      213: 5282650906830137413
+    second: Fractal_fih_spritesheet_38
+  - first:
+      213: -5618181791613649564
+    second: Fractal_fih_spritesheet_39
+  - first:
+      213: -3132783729725844687
+    second: Fractal_fih_spritesheet_40
+  - first:
+      213: 8284689189290162052
+    second: Fractal_fih_spritesheet_41
+  - first:
+      213: 8681291060514423637
+    second: Fractal_fih_spritesheet_42
+  - first:
+      213: -8987203053469370316
+    second: Fractal_fih_spritesheet_43
+  - first:
+      213: 2006127479323607466
+    second: Fractal_fih_spritesheet_44
+  - first:
+      213: 9095696460126301888
+    second: Fractal_fih_spritesheet_45
+  - first:
+      213: -8439547222656677907
+    second: Fractal_fih_spritesheet_46
+  - first:
+      213: -4863976261715747912
+    second: Fractal_fih_spritesheet_47
+  - first:
+      213: 5155418250281702686
+    second: Fractal_fih_spritesheet_48
+  - first:
+      213: -3160510857779439008
+    second: Fractal_fih_spritesheet_49
+  - first:
+      213: -6085339397542652916
+    second: Fractal_fih_spritesheet_50
+  - first:
+      213: -3348798607013738198
+    second: Fractal_fih_spritesheet_51
+  - first:
+      213: -7255392314968656142
+    second: Fractal_fih_spritesheet_52
+  - first:
+      213: 3398397831003373308
+    second: Fractal_fih_spritesheet_53
+  - first:
+      213: 443140064851420926
+    second: Fractal_fih_spritesheet_54
+  - first:
+      213: -3464903418388031591
+    second: Fractal_fih_spritesheet_55
+  - first:
+      213: -8724984088787818237
+    second: Fractal_fih_spritesheet_56
+  - first:
+      213: -4181771100520526552
+    second: Fractal_fih_spritesheet_57
+  - first:
+      213: 9089862154920430130
+    second: Fractal_fih_spritesheet_58
+  - first:
+      213: 8518684356496582754
+    second: Fractal_fih_spritesheet_59
+  - first:
+      213: -4419132830386669750
+    second: Fractal_fih_spritesheet_60
+  - first:
+      213: 8520498995366756599
+    second: Fractal_fih_spritesheet_61
+  - first:
+      213: 4820455351265463472
+    second: Fractal_fih_spritesheet_62
+  - first:
+      213: -5113999563631084421
+    second: Fractal_fih_spritesheet_63
+  - first:
+      213: 234454934342119355
+    second: Fractal_fih_spritesheet_64
+  - first:
+      213: -7637130353608790078
+    second: Fractal_fih_spritesheet_65
+  - first:
+      213: -2544582685668557186
+    second: Fractal_fih_spritesheet_66
+  - first:
+      213: -6932726770477792025
+    second: Fractal_fih_spritesheet_67
+  - first:
+      213: -1517020451262947280
+    second: Fractal_fih_spritesheet_68
+  - first:
+      213: 1505197144543835756
+    second: Fractal_fih_spritesheet_69
+  - first:
+      213: 5079442661351512415
+    second: Fractal_fih_spritesheet_70
+  - first:
+      213: 6036819792420310919
+    second: Fractal_fih_spritesheet_71
+  - first:
+      213: 4695644932888738637
+    second: Fractal_fih_spritesheet_72
+  - first:
+      213: -6316215405530217599
+    second: Fractal_fih_spritesheet_73
+  - first:
+      213: 7197713996378627041
+    second: Fractal_fih_spritesheet_74
+  - first:
+      213: 5802195846093401965
+    second: Fractal_fih_spritesheet_75
+  - first:
+      213: -3191583785092556540
+    second: Fractal_fih_spritesheet_76
+  - first:
+      213: 3356263528164458980
+    second: Fractal_fih_spritesheet_77
+  - first:
+      213: -7200715831023266664
+    second: Fractal_fih_spritesheet_78
+  - first:
+      213: -6604705789311191633
+    second: Fractal_fih_spritesheet_79
+  - first:
+      213: 2079406178757158266
+    second: Fractal_fih_spritesheet_80
+  - first:
+      213: -5216473066546592607
+    second: Fractal_fih_spritesheet_81
+  - first:
+      213: 6700574643329065735
+    second: Fractal_fih_spritesheet_82
+  - first:
+      213: -7870241137841326301
+    second: Fractal_fih_spritesheet_83
+  - first:
+      213: 8112375967628441978
+    second: Fractal_fih_spritesheet_84
+  - first:
+      213: 675230403578868697
+    second: Fractal_fih_spritesheet_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 3904
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65116b0c7d05313c0800000000000000
+      internalID: -4390076324174753450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 3562
+        y: 3864
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a542252c2466d60800000000000000
+      internalID: 7883061600127834709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 5630
+        y: 3864
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0ac96a38ca7f270800000000000000
+      internalID: 8284279721007292610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 7698
+        y: 3864
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e90c2b431697220800000000000000
+      internalID: 2484123548436700722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 9766
+        y: 3864
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6f493bcc483ec90800000000000000
+      internalID: -7141718569358395703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 3824
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98341b104120dfcc0800000000000000
+      internalID: -3675779435913460855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2324
+        width: 1942
+        height: 1432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637a45cb0d89b2510800000000000000
+      internalID: 1525480921075328822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 3333
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd0222dac50afa00800000000000000
+      internalID: 790951053223923120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 2092
+        y: 2324
+        width: 1942
+        height: 1432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51617cd9341b45660800000000000000
+      internalID: 7373713393880339989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 4044
+        y: 3333
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a85a02c14724e1f0800000000000000
+      internalID: -1016644452497074015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 4160
+        y: 2324
+        width: 2005
+        height: 1432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ecd6099ad78518a0800000000000000
+      internalID: -6335007927886750492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 6167
+        y: 3333
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5664a20b229d8f0800000000000000
+      internalID: -515342542338365990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 6577
+        y: 2284
+        width: 1593
+        height: 1491
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da74cce075042d9d0800000000000000
+      internalID: -2751065679715350611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 8180
+        y: 3333
+        width: 63
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7d11ea39f8ca710800000000000000
+      internalID: 1705896223309944757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 8296
+        y: 2324
+        width: 1942
+        height: 1432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c756561d8a9e96060800000000000000
+      internalID: 6947340811472561532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 10248
+        y: 3333
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51dda4ee9a67e50b0800000000000000
+      internalID: -5738018403003998955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 3303
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0f32fb592ccff10800000000000000
+      internalID: 2304931057719570672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 4038
+        y: 3303
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42feb7b15ae8b1a50800000000000000
+      internalID: 6492940127566556964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 8174
+        y: 3303
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610e80ac4d4f8d180800000000000000
+      internalID: -9090246653087522794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 10242
+        y: 3303
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235cedadc2c772ca0800000000000000
+      internalID: -6041723843001793230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 3201
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63846b84a78302790800000000000000
+      internalID: -7556978076870621130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 4032
+        y: 3201
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a548e1c969561a2d0800000000000000
+      internalID: -3269220156955524006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 8168
+        y: 3201
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb95f5de22f63550800000000000000
+      internalID: 6140361424938310649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 10236
+        y: 3201
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dffe6d47231c870800000000000000
+      internalID: 8701291432460156216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 8168
+        y: 3161
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e286e7e039dbff90800000000000000
+      internalID: -6918697598452333852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 6277
+        y: 3083
+        width: 50
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4971a68d26a4749b0800000000000000
+      internalID: -5096022664948344940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 6387
+        y: 2990
+        width: 180
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ae9eda97e9dfa80800000000000000
+      internalID: -8431408681921680776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 6469
+        y: 3082
+        width: 50
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e38ea5f1d7051100800000000000000
+      internalID: 77977166900265956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 6277
+        y: 3053
+        width: 33
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e60e2e7cef81abb0800000000000000
+      internalID: -4926498271474612508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 6228
+        y: 3043
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1233a72b833338660800000000000000
+      internalID: 7386804132423283489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 6269
+        y: 3043
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85404b1a314d8f090800000000000000
+      internalID: -8000411557241289640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 6277
+        y: 3037
+        width: 50
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181bd4bc3bebad1a0800000000000000
+      internalID: -6783900209260940927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 6325
+        y: 3043
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b291814ba5b792a0800000000000000
+      internalID: -6730711370938871116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 6365
+        y: 3043
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccd9f95d67efedb0800000000000000
+      internalID: -4760331824260326200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 6337
+        y: 3031
+        width: 30
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6c9d43f78310880800000000000000
+      internalID: -8646567690575952169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 6278
+        y: 3005
+        width: 49
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7486e78301d2cfa0800000000000000
+      internalID: -5781829158495157124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_36
+      rect:
+        serializedVersion: 2
+        x: 6565
+        y: 3001
+        width: 98
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36d671374e862420800000000000000
+      internalID: 2604925870904104510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_37
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 2866
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc5a41d09786ede0800000000000000
+      internalID: -1304205986020827965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_38
+      rect:
+        serializedVersion: 2
+        x: 4030
+        y: 2866
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5486106d20fbf4940800000000000000
+      internalID: 5282650906830137413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_39
+      rect:
+        serializedVersion: 2
+        x: 8166
+        y: 2866
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46dfc4b4d653802b0800000000000000
+      internalID: -5618181791613649564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_40
+      rect:
+        serializedVersion: 2
+        x: 10234
+        y: 2866
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1335197cbcd1684d0800000000000000
+      internalID: -3132783729725844687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_41
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 2764
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487b82a6ce029f270800000000000000
+      internalID: 8284689189290162052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_42
+      rect:
+        serializedVersion: 2
+        x: 4035
+        y: 2764
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5538cbd59342a7870800000000000000
+      internalID: 8681291060514423637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_43
+      rect:
+        serializedVersion: 2
+        x: 8171
+        y: 2764
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438f6a9607a074380800000000000000
+      internalID: -8987203053469370316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_44
+      rect:
+        serializedVersion: 2
+        x: 10239
+        y: 2764
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1cb33405237db10800000000000000
+      internalID: 2006127479323607466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_45
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 2734
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce2b9a4db76a3e70800000000000000
+      internalID: 9095696460126301888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_46
+      rect:
+        serializedVersion: 2
+        x: 4041
+        y: 2734
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de70a600484b0ea80800000000000000
+      internalID: -8439547222656677907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_47
+      rect:
+        serializedVersion: 2
+        x: 8177
+        y: 2727
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb10844c5faf7cb0800000000000000
+      internalID: -4863976261715747912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_48
+      rect:
+        serializedVersion: 2
+        x: 10245
+        y: 2734
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e155b948599bb8740800000000000000
+      internalID: 5155418250281702686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_49
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 2214
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a9a45be1c9324d0800000000000000
+      internalID: -3160510857779439008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_50
+      rect:
+        serializedVersion: 2
+        x: 3554
+        y: 2214
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04d7c73f088c8ba0800000000000000
+      internalID: -6085339397542652916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_51
+      rect:
+        serializedVersion: 2
+        x: 5622
+        y: 2214
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a298f9cd86da681d0800000000000000
+      internalID: -3348798607013738198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_52
+      rect:
+        serializedVersion: 2
+        x: 7690
+        y: 2214
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6b138512baf4b90800000000000000
+      internalID: -7255392314968656142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_53
+      rect:
+        serializedVersion: 2
+        x: 7703
+        y: 2221
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfef96262d8892f20800000000000000
+      internalID: 3398397831003373308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_54
+      rect:
+        serializedVersion: 2
+        x: 9758
+        y: 2214
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef666378a89562600800000000000000
+      internalID: 443140064851420926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_55
+      rect:
+        serializedVersion: 2
+        x: 7723
+        y: 2195
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997d1f5e2b03aefc0800000000000000
+      internalID: -3464903418388031591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_56
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 1796
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309eddcb231aae680800000000000000
+      internalID: -8724984088787818237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_57
+      rect:
+        serializedVersion: 2
+        x: 3562
+        y: 1796
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82dca7d075d57f5c0800000000000000
+      internalID: -4181771100520526552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_58
+      rect:
+        serializedVersion: 2
+        x: 5630
+        y: 1796
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a8c41487da52e70800000000000000
+      internalID: 9089862154920430130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_59
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 256
+        width: 1942
+        height: 1432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268e7aec942783670800000000000000
+      internalID: 8518684356496582754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_60
+      rect:
+        serializedVersion: 2
+        x: 2477
+        y: 216
+        width: 1566
+        height: 1491
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a473985ba161ca2c0800000000000000
+      internalID: -4419132830386669750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_61
+      rect:
+        serializedVersion: 2
+        x: 4160
+        y: 256
+        width: 2035
+        height: 1432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f088e751b4ee3670800000000000000
+      internalID: 8520498995366756599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_62
+      rect:
+        serializedVersion: 2
+        x: 5601
+        y: 1657
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc0fc32a92b5e240800000000000000
+      internalID: 4820455351265463472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_63
+      rect:
+        serializedVersion: 2
+        x: 5652
+        y: 1681
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c3444fd7c6709b0800000000000000
+      internalID: -5113999563631084421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_64
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 1265
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfac454583f04300800000000000000
+      internalID: 234454934342119355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_65
+      rect:
+        serializedVersion: 2
+        x: 4044
+        y: 1265
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf6bc91866730690800000000000000
+      internalID: -7637130353608790078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_66
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1235
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ebd177783dfacd0800000000000000
+      internalID: -2544582685668557186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_67
+      rect:
+        serializedVersion: 2
+        x: 4038
+        y: 1235
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e484d0cbb10acf90800000000000000
+      internalID: -6932726770477792025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_68
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 1133
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0302875efe572fae0800000000000000
+      internalID: -1517020451262947280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_69
+      rect:
+        serializedVersion: 2
+        x: 2413
+        y: 1067
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66b77df3d883e410800000000000000
+      internalID: 1505197144543835756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_70
+      rect:
+        serializedVersion: 2
+        x: 2141
+        y: 1015
+        width: 50
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5952de303ecd7640800000000000000
+      internalID: 5079442661351512415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_71
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 1014
+        width: 50
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f8244ed9717c350800000000000000
+      internalID: 6036819792420310919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_72
+      rect:
+        serializedVersion: 2
+        x: 2321
+        y: 1006
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b323810384a2140800000000000000
+      internalID: 4695644932888738637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_73
+      rect:
+        serializedVersion: 2
+        x: 2092
+        y: 975
+        width: 57
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183858cad8b4858a0800000000000000
+      internalID: -6316215405530217599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_74
+      rect:
+        serializedVersion: 2
+        x: 2147
+        y: 969
+        width: 44
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb510d9eba63e360800000000000000
+      internalID: 7197713996378627041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_75
+      rect:
+        serializedVersion: 2
+        x: 2189
+        y: 962
+        width: 192
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fe4a3716a858050800000000000000
+      internalID: 5802195846093401965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_76
+      rect:
+        serializedVersion: 2
+        x: 2379
+        y: 974
+        width: 87
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40959aa057735b3d0800000000000000
+      internalID: -3191583785092556540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_77
+      rect:
+        serializedVersion: 2
+        x: 2141
+        y: 937
+        width: 28
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e187d885e7d39e20800000000000000
+      internalID: 3356263528164458980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_78
+      rect:
+        serializedVersion: 2
+        x: 2429
+        y: 933
+        width: 50
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894935b4a1be11c90800000000000000
+      internalID: -7200715831023266664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_79
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 798
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5f32ee31f5754a0800000000000000
+      internalID: -6604705789311191633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_80
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 696
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75a29407e88bdc10800000000000000
+      internalID: 2079406178757158266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_81
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 666
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a40910526d5b97b0800000000000000
+      internalID: -5216473066546592607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_82
+      rect:
+        serializedVersion: 2
+        x: 4041
+        y: 666
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7036e9e03293dfc50800000000000000
+      internalID: 6700574643329065735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_83
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 146
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3273d4a226947c290800000000000000
+      internalID: -7870241137841326301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_84
+      rect:
+        serializedVersion: 2
+        x: 3554
+        y: 146
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79b8ea16f2f49070800000000000000
+      internalID: 8112375967628441978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fractal_fih_spritesheet_85
+      rect:
+        serializedVersion: 2
+        x: 5622
+        y: 146
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3bcda7976ee5900800000000000000
+      internalID: 675230403578868697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fractal_fih_spritesheet_0: -4390076324174753450
+      Fractal_fih_spritesheet_1: 7883061600127834709
+      Fractal_fih_spritesheet_10: -6335007927886750492
+      Fractal_fih_spritesheet_11: -515342542338365990
+      Fractal_fih_spritesheet_12: -2751065679715350611
+      Fractal_fih_spritesheet_13: 1705896223309944757
+      Fractal_fih_spritesheet_14: 6947340811472561532
+      Fractal_fih_spritesheet_15: -5738018403003998955
+      Fractal_fih_spritesheet_16: 2304931057719570672
+      Fractal_fih_spritesheet_17: 6492940127566556964
+      Fractal_fih_spritesheet_18: -9090246653087522794
+      Fractal_fih_spritesheet_19: -6041723843001793230
+      Fractal_fih_spritesheet_2: 8284279721007292610
+      Fractal_fih_spritesheet_20: -7556978076870621130
+      Fractal_fih_spritesheet_21: -3269220156955524006
+      Fractal_fih_spritesheet_22: 6140361424938310649
+      Fractal_fih_spritesheet_23: 8701291432460156216
+      Fractal_fih_spritesheet_24: -6918697598452333852
+      Fractal_fih_spritesheet_25: -5096022664948344940
+      Fractal_fih_spritesheet_26: -8431408681921680776
+      Fractal_fih_spritesheet_27: 77977166900265956
+      Fractal_fih_spritesheet_28: -4926498271474612508
+      Fractal_fih_spritesheet_29: 7386804132423283489
+      Fractal_fih_spritesheet_3: 2484123548436700722
+      Fractal_fih_spritesheet_30: -8000411557241289640
+      Fractal_fih_spritesheet_31: -6783900209260940927
+      Fractal_fih_spritesheet_32: -6730711370938871116
+      Fractal_fih_spritesheet_33: -4760331824260326200
+      Fractal_fih_spritesheet_34: -8646567690575952169
+      Fractal_fih_spritesheet_35: -5781829158495157124
+      Fractal_fih_spritesheet_36: 2604925870904104510
+      Fractal_fih_spritesheet_37: -1304205986020827965
+      Fractal_fih_spritesheet_38: 5282650906830137413
+      Fractal_fih_spritesheet_39: -5618181791613649564
+      Fractal_fih_spritesheet_4: -7141718569358395703
+      Fractal_fih_spritesheet_40: -3132783729725844687
+      Fractal_fih_spritesheet_41: 8284689189290162052
+      Fractal_fih_spritesheet_42: 8681291060514423637
+      Fractal_fih_spritesheet_43: -8987203053469370316
+      Fractal_fih_spritesheet_44: 2006127479323607466
+      Fractal_fih_spritesheet_45: 9095696460126301888
+      Fractal_fih_spritesheet_46: -8439547222656677907
+      Fractal_fih_spritesheet_47: -4863976261715747912
+      Fractal_fih_spritesheet_48: 5155418250281702686
+      Fractal_fih_spritesheet_49: -3160510857779439008
+      Fractal_fih_spritesheet_5: -3675779435913460855
+      Fractal_fih_spritesheet_50: -6085339397542652916
+      Fractal_fih_spritesheet_51: -3348798607013738198
+      Fractal_fih_spritesheet_52: -7255392314968656142
+      Fractal_fih_spritesheet_53: 3398397831003373308
+      Fractal_fih_spritesheet_54: 443140064851420926
+      Fractal_fih_spritesheet_55: -3464903418388031591
+      Fractal_fih_spritesheet_56: -8724984088787818237
+      Fractal_fih_spritesheet_57: -4181771100520526552
+      Fractal_fih_spritesheet_58: 9089862154920430130
+      Fractal_fih_spritesheet_59: 8518684356496582754
+      Fractal_fih_spritesheet_6: 1525480921075328822
+      Fractal_fih_spritesheet_60: -4419132830386669750
+      Fractal_fih_spritesheet_61: 8520498995366756599
+      Fractal_fih_spritesheet_62: 4820455351265463472
+      Fractal_fih_spritesheet_63: -5113999563631084421
+      Fractal_fih_spritesheet_64: 234454934342119355
+      Fractal_fih_spritesheet_65: -7637130353608790078
+      Fractal_fih_spritesheet_66: -2544582685668557186
+      Fractal_fih_spritesheet_67: -6932726770477792025
+      Fractal_fih_spritesheet_68: -1517020451262947280
+      Fractal_fih_spritesheet_69: 1505197144543835756
+      Fractal_fih_spritesheet_7: 790951053223923120
+      Fractal_fih_spritesheet_70: 5079442661351512415
+      Fractal_fih_spritesheet_71: 6036819792420310919
+      Fractal_fih_spritesheet_72: 4695644932888738637
+      Fractal_fih_spritesheet_73: -6316215405530217599
+      Fractal_fih_spritesheet_74: 7197713996378627041
+      Fractal_fih_spritesheet_75: 5802195846093401965
+      Fractal_fih_spritesheet_76: -3191583785092556540
+      Fractal_fih_spritesheet_77: 3356263528164458980
+      Fractal_fih_spritesheet_78: -7200715831023266664
+      Fractal_fih_spritesheet_79: -6604705789311191633
+      Fractal_fih_spritesheet_8: 7373713393880339989
+      Fractal_fih_spritesheet_80: 2079406178757158266
+      Fractal_fih_spritesheet_81: -5216473066546592607
+      Fractal_fih_spritesheet_82: 6700574643329065735
+      Fractal_fih_spritesheet_83: -7870241137841326301
+      Fractal_fih_spritesheet_84: 8112375967628441978
+      Fractal_fih_spritesheet_85: 675230403578868697
+      Fractal_fih_spritesheet_9: -1016644452497074015
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
