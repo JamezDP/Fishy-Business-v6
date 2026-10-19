@@ -15,7 +15,7 @@ public class HookControl : MonoBehaviour
 
     public float leftBound = 10f;
     public float rightBound = 500f;
-    public float bottomBound = -280f;
+    public float bottomBound = -311f;
 
 
 
@@ -60,7 +60,7 @@ public class HookControl : MonoBehaviour
             }
             transform.position += new Vector3(0, yVel, 0) * Time.deltaTime;
 
-            if ((transform.position.x < leftBound || transform.position.y < bottomBound) && !snapped)
+            if ((transform.position.x < leftBound || transform.position.y < bottomBound || transform.position.x > rightBound) && !snapped)
             {
                 snapped = true;
                 baitLevel = -1;
@@ -78,7 +78,7 @@ public class HookControl : MonoBehaviour
 
     void Reel()
     {
-        if (Input.GetMouseButton(0) || snapped)
+        if (Input.GetKey(KeyCode.Space) || snapped)
         {
             float direction = Mathf.Atan2(hookHome.transform.position.y - transform.position.y, hookHome.transform.position.x - transform.position.x);
             transform.position += new Vector3(Mathf.Cos(direction), Mathf.Sin(direction), 0) * pullMagnitude * Time.deltaTime;

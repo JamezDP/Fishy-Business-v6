@@ -155,7 +155,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishData
   fishName: Govy
   fishId: 3
-  value: 1
+  value: 4
   baitLevel: 2
   spawnerMax: 6
   spawnerProb: 2

@@ -1,4 +1,6 @@
+using System.Threading.Tasks;
 using UnityEngine;
+
 
 public class Shop : MonoBehaviour
 
@@ -8,23 +10,40 @@ public class Shop : MonoBehaviour
     [SerializeField] public GameObject shopUI;
     public GameObject UpgradeUI;
     public GameObject titleScreen;
-    public GameObject startButton;
     public GameObject moneyOverlay;
     public GameObject MoneyAmountText;
+    public GameObject AddedMoneyText;
+    public GameObject IdleInstructions;
+    public GameObject PostTutorialInstructions;
+    public GameObject SellInstructions;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         hook = GameObject.FindWithTag("Hook").GetComponent<HookControl>();
+        titleScreen.SetActive(true);
         shopUI.SetActive(false);
         UpgradeUI.SetActive(false);
-        titleScreen.SetActive(true);
         moneyOverlay.SetActive(false);
+        AddedMoneyText.SetActive(false);
+        IdleInstructions.SetActive(false);
+        PostTutorialInstructions.SetActive(false);
+        SellInstructions.SetActive(false);
     }
 
     // Update is called once per frame
     void Update()
     {
+
+        if (GameManager.Instance.currentState == GameManager.gameState.idle)
+        {
+            IdleInstructions.SetActive(true);
+        }
+        else
+        {
+            IdleInstructions.SetActive(false);
+        }
 
         if (GameManager.Instance.currentState == GameManager.gameState.title && Input.GetKeyDown(KeyCode.Return))
         {
@@ -43,16 +62,25 @@ public class Shop : MonoBehaviour
             UpgradeUI.SetActive(false);
 
         }
-        if (GameManager.Instance.currentState == GameManager.gameState.idle && Input.GetKeyDown(KeyCode.R))
+        if (GameManager.Instance.currentState == GameManager.gameState.idle && Input.GetKeyDown(KeyCode.Tab))
         {
             GameManager.Instance.currentState = GameManager.gameState.selling;
             UpgradeUI.SetActive(true);
         }
-        else if (GameManager.Instance.currentState == GameManager.gameState.selling && (Input.GetKeyDown(KeyCode.R) || Input.GetKeyDown(KeyCode.Escape)))
+        else if (GameManager.Instance.currentState == GameManager.gameState.selling && (Input.GetKeyDown(KeyCode.Tab) || Input.GetKeyDown(KeyCode.Escape)))
         {
             GameManager.Instance.currentState = GameManager.gameState.idle;
             shopUI.SetActive(false);
             UpgradeUI.SetActive(false);
+        }
+
+        if (hook != null && hook.hookedFish != null && hook.hookedFish.GetComponent<FishData>() != null && GameManager.Instance.currentState == GameManager.gameState.idle)
+        {
+            SellInstructions.SetActive(true);
+        }
+        else
+        {
+            SellInstructions.SetActive(false);
         }
 
         if (hook != null && hook.hookedFish != null && hook.hookedFish.GetComponent<FishData>() != null && GameManager.Instance.currentState == GameManager.gameState.idle && Input.GetKeyDown(KeyCode.S))
@@ -68,10 +96,15 @@ public class Shop : MonoBehaviour
         GameManager.Instance.currentState = GameManager.gameState.idle;
         titleScreen.SetActive(false);
     }
-    private void addMoney (int amount)
+    private async void addMoney (int amount)
     {
         money += amount;
         moneyOverlay.SetActive(true);
         MoneyAmountText.GetComponent<TMPro.TextMeshProUGUI>().text = money.ToString();
+        AddedMoneyText.GetComponent<TMPro.TextMeshProUGUI>().text = "+" + amount.ToString();
+        AddedMoneyText.SetActive(true);
+        PostTutorialInstructions.SetActive(true);
+        await Task.Delay((int)(1f * 1000));
+        AddedMoneyText.SetActive(false);
     }
 }

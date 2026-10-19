@@ -64,30 +64,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishData
   fishName: skeleton
   fishId: 8
-  value: 12
+  value: 30
   baitLevel: 2
   spawnerMax: 1
-  spawnerProb: 0
-  minBaitLevel: 1
-  maxBaitLevel: 1
-  moveSpeed: 6
-  chaseSpeedMult: 0.7
-  chaseRadius: 30
+  spawnerProb: 10
+  minBaitLevel: -5
+  maxBaitLevel: -5
+  moveSpeed: 2
+  chaseSpeedMult: 2.5
+  chaseRadius: 40
   hookRadius: 4
   patrolDirChangeProb: 2
-  patrolDirChangeMinTime: 3
+  patrolDirChangeMinTime: 5
   patrolDirChangeMaxTime: 7
-  patrolDirXChangeProb: 50
-  patrolDirRange: 120
-  patrolSpeedDecrease: 2.5
-  hardMinDepth: 275
-  hardMaxDepth: 300
-  hardLeftBound: 20
-  hardRightBound: 1000
-  normalMinDepth: 280
-  normalMaxDepth: 300
+  patrolDirXChangeProb: 2
+  patrolDirRange: 40
+  patrolSpeedDecrease: 0.4
+  hardMinDepth: 330
+  hardMaxDepth: 335
+  hardLeftBound: 250
+  hardRightBound: 550
+  normalMinDepth: 330
+  normalMaxDepth: 330
   normalLeftBound: 300
-  normalRightBound: 800
+  normalRightBound: 500
 --- !u!1 &7496685381289464488
 GameObject:
   m_ObjectHideFlags: 0

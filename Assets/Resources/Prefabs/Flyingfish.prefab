@@ -155,7 +155,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishData
   fishName: Flyingfish
   fishId: 7
-  value: 9
+  value: 6
   baitLevel: 2
   spawnerMax: 8
   spawnerProb: 1
