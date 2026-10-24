@@ -73,7 +73,7 @@ MonoBehaviour:
   moveSpeed: 12
   chaseSpeedMult: 1.4
   chaseRadius: 50
-  hookRadius: 4
+  hookRadius: 8
   patrolDirChangeProb: 2
   patrolDirChangeMinTime: 3
   patrolDirChangeMaxTime: 7

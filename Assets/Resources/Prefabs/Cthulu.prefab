@@ -164,7 +164,7 @@ MonoBehaviour:
   moveSpeed: 15
   chaseSpeedMult: 1.2
   chaseRadius: 40
-  hookRadius: 12
+  hookRadius: 15
   patrolDirChangeProb: 2
   patrolDirChangeMinTime: 3
   patrolDirChangeMaxTime: 7
@@ -173,12 +173,12 @@ MonoBehaviour:
   patrolSpeedDecrease: 2
   hardMinDepth: 190
   hardMaxDepth: 270
-  hardLeftBound: 850
-  hardRightBound: 1100
+  hardLeftBound: 950
+  hardRightBound: 1050
   normalMinDepth: 200
   normalMaxDepth: 240
-  normalLeftBound: 1015
-  normalRightBound: 1030
+  normalLeftBound: 1000
+  normalRightBound: 1010
 --- !u!1 &8923885268011416216
 GameObject:
   m_ObjectHideFlags: 0

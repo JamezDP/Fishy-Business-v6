@@ -64,7 +64,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishData
   fishName: skeleton
   fishId: 8
-  value: 30
+  value: 150
   baitLevel: 2
   spawnerMax: 1
   spawnerProb: 10
@@ -73,7 +73,7 @@ MonoBehaviour:
   moveSpeed: 2
   chaseSpeedMult: 2.5
   chaseRadius: 40
-  hookRadius: 4
+  hookRadius: 10
   patrolDirChangeProb: 2
   patrolDirChangeMinTime: 5
   patrolDirChangeMaxTime: 7

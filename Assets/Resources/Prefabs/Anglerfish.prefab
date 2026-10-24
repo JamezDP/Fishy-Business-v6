@@ -251,17 +251,17 @@ MonoBehaviour:
   spawnerMax: 6
   spawnerProb: 1
   minBaitLevel: 2
-  maxBaitLevel: 4
-  moveSpeed: 7
-  chaseSpeedMult: 0.8
+  maxBaitLevel: 3
+  moveSpeed: 8
+  chaseSpeedMult: 0.9
   chaseRadius: 30
-  hookRadius: 7
+  hookRadius: 8
   patrolDirChangeProb: 2
   patrolDirChangeMinTime: 3
   patrolDirChangeMaxTime: 7
   patrolDirXChangeProb: 50
   patrolDirRange: 90
-  patrolSpeedDecrease: 2.5
+  patrolSpeedDecrease: 1
   hardMinDepth: 230
   hardMaxDepth: 300
   hardLeftBound: 75

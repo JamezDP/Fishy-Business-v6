@@ -2,6 +2,7 @@ using UnityEngine;
 using System;
 
 public class QuestUI : MonoBehaviour {
+    [SerializeField] private AudioManager audioManager;
     [SerializeField] private Shop shop;
     [SerializeField] private HookControl hook;
     [SerializeField] private GameObject customerSprites;
@@ -16,6 +17,7 @@ public class QuestUI : MonoBehaviour {
     public void submitButton() {
         if (hook.hookedFish.GetComponent<FishData>() != null && (hook.hookedFish.GetComponent<FishData>().fishId == fishIndex[customerCount])) {
             shop.addMoney(rewards[customerCount]);
+            audioManager.playSoundBell();
             customerSprites.transform.GetChild(customerCount).gameObject.SetActive(false);
             customerCount++;
             customerSprites.transform.GetChild(customerCount).gameObject.SetActive(true);

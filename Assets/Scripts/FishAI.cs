@@ -82,6 +82,7 @@ public class FishAI : MonoBehaviour {
                 fishMove();
             } else {
                 state = fishState.patrol;
+                lastDirChangeTime = 0f;
             }
         }
     }

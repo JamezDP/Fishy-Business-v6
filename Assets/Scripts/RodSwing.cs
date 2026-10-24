@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class RodSwing : MonoBehaviour
 {
+    [SerializeField] private AudioManager audioManager;
     private HookControl hookVar;
     [SerializeField] private Shop shop;
     public float strength = 0f;
@@ -54,6 +55,7 @@ public class RodSwing : MonoBehaviour
             }
             else if (GameManager.Instance.currentState == GameManager.gameState.casting && Input.GetKeyUp(KeyCode.Space))
             {
+                audioManager.playSoundRod();
                 rodAngle = 0;
                 midAir = true;
                 yVel = strength * strengthToVelocityMultiplier;                

@@ -5,6 +5,7 @@ using UnityEngine;
 public class Shop : MonoBehaviour
 
 {
+    [SerializeField] private AudioManager audioManager;
     private HookControl hook;
     public int money;
     [SerializeField] public GameObject shopUI;
@@ -99,6 +100,7 @@ public class Shop : MonoBehaviour
     }
     public async void addMoney (int amount)
     {
+        audioManager.playSoundCoin();
         money += amount;
         moneyOverlay.SetActive(true);
         MoneyAmountText.GetComponent<TMPro.TextMeshProUGUI>().text = money.ToString();
@@ -111,6 +113,7 @@ public class Shop : MonoBehaviour
 
     public async void subtractMoney (int amount)
     {
+        audioManager.playSoundCoin();
         money -= amount;
         moneyOverlay.SetActive(true);
         MoneyAmountText.GetComponent<TMPro.TextMeshProUGUI>().text = money.ToString();
