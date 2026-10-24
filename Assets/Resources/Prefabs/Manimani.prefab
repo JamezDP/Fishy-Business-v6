@@ -86,8 +86,8 @@ MonoBehaviour:
   hardRightBound: 1000
   normalMinDepth: 80
   normalMaxDepth: 150
-  normalLeftBound: 580
-  normalRightBound: 680
+  normalLeftBound: 520
+  normalRightBound: 600
 --- !u!1 &8345088411503054226
 GameObject:
   m_ObjectHideFlags: 0

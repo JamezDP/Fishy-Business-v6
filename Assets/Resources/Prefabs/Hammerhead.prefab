@@ -173,12 +173,12 @@ MonoBehaviour:
   patrolSpeedDecrease: 2.8
   hardMinDepth: 200
   hardMaxDepth: 275
-  hardLeftBound: 500
+  hardLeftBound: 400
   hardRightBound: 900
   normalMinDepth: 230
   normalMaxDepth: 250
-  normalLeftBound: 675
-  normalRightBound: 740
+  normalLeftBound: 500
+  normalRightBound: 600
 --- !u!1 &8192683164396269753
 GameObject:
   m_ObjectHideFlags: 0
