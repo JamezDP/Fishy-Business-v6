@@ -9,12 +9,16 @@ public class FishSpawner : MonoBehaviour
     private GameObject[] fishPrefabs;
     private List<int> fishNums = new List<int>();
     private List<FishData> fishDatas = new List<FishData>();
-    [SerializeField] private GameObject gameCamera;
+    [SerializeField] private Camera gameCamera;
 
     public float spawnTime = 2f;
 
     void Start()
     {
+        if (gameCamera == null)
+        {
+            gameCamera = Camera.main;
+        }
         fishPrefabs = Resources.LoadAll<GameObject>("Prefabs");
 
         foreach (GameObject fish in fishPrefabs)
@@ -33,9 +37,9 @@ public class FishSpawner : MonoBehaviour
                 var fishData = fish.GetComponent<FishData>();
                 if (fishData != null)
                 {
-                    fishNums[fishData.fishId] = fishData.spawnerMax / 2;
+                    fishNums[fishData.fishId] = fishData.spawnerMax;
                     fishDatas[fishData.fishId] = fishData;
-                    for (int i = 0; i < fishData.spawnerMax / 2; i++)
+                    for (int i = 0; i < fishData.spawnerMax; i++)
                     {
                         SpawnFish(fish, fishData);
                     }
@@ -72,8 +76,8 @@ public class FishSpawner : MonoBehaviour
         {
             var cameraX = gameCamera.transform.position.x;
             var cameraY = gameCamera.transform.position.y;
-            var cameraWidth = Camera.main.orthographicSize * Camera.main.aspect;
-            var cameraHeight = Camera.main.orthographicSize;
+            var cameraWidth = gameCamera.orthographicSize * gameCamera.aspect;
+            var cameraHeight = gameCamera.orthographicSize;
 
             if (!(spawnX > cameraX - cameraWidth && spawnX < cameraX + cameraWidth &&
                 -spawnY > cameraY - cameraHeight && -spawnY < cameraY + cameraHeight))

@@ -141,6 +141,7 @@ MonoBehaviour:
   state: 0
   FishMouth: {fileID: 445595945740608462}
   fishSpriteRenderer: {fileID: 4646238990990662470}
+  gameCamera: {fileID: 0}
 --- !u!114 &852152605817392645
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -157,7 +158,7 @@ MonoBehaviour:
   fishId: 6
   value: 80
   baitLevel: 2
-  spawnerMax: 2
+  spawnerMax: 1
   spawnerProb: 1
   minBaitLevel: 1
   maxBaitLevel: 1

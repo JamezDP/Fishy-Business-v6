@@ -22,6 +22,7 @@ public class Shop : MonoBehaviour
     void Start()
     {
         hook = GameObject.FindWithTag("Hook").GetComponent<HookControl>();
+        
         titleScreen.SetActive(true);
         shopUI.SetActive(false);
         UpgradeUI.SetActive(false);
