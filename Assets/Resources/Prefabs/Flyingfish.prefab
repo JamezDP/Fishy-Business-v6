@@ -141,7 +141,6 @@ MonoBehaviour:
   state: 0
   FishMouth: {fileID: 4745169579157325258}
   fishSpriteRenderer: {fileID: 7591835618811261231}
-  gameCamera: {fileID: 0}
 --- !u!114 &7772553086118791108
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -175,7 +174,7 @@ MonoBehaviour:
   hardMinDepth: 5
   hardMaxDepth: 23
   hardLeftBound: 30
-  hardRightBound: 1200
+  hardRightBound: 1000
   normalMinDepth: 10
   normalMaxDepth: 20
   normalLeftBound: 50

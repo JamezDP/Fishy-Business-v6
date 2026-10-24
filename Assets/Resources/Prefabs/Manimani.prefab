@@ -50,7 +50,6 @@ MonoBehaviour:
   state: 0
   FishMouth: {fileID: 2172254891124419363}
   fishSpriteRenderer: {fileID: 848051546917441002}
-  gameCamera: {fileID: 0}
 --- !u!114 &1951910738965053086
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65,9 +64,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishData
   fishName: Manimani
   fishId: 16
-  value: 47
+  value: 138
   baitLevel: 5
-  spawnerMax: 0
+  spawnerMax: 1
   spawnerProb: 0
   minBaitLevel: 2
   maxBaitLevel: 3
@@ -81,14 +80,14 @@ MonoBehaviour:
   patrolDirXChangeProb: 50
   patrolDirRange: 120
   patrolSpeedDecrease: 2.5
-  hardMinDepth: 150
+  hardMinDepth: 60
   hardMaxDepth: 270
   hardLeftBound: 400
-  hardRightBound: 1200
-  normalMinDepth: 175
-  normalMaxDepth: 275
-  normalLeftBound: 650
-  normalRightBound: 1050
+  hardRightBound: 1000
+  normalMinDepth: 80
+  normalMaxDepth: 150
+  normalLeftBound: 580
+  normalRightBound: 680
 --- !u!1 &8345088411503054226
 GameObject:
   m_ObjectHideFlags: 0

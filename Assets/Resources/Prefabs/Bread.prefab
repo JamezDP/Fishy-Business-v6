@@ -66,8 +66,8 @@ MonoBehaviour:
   fishId: 10
   value: 22
   baitLevel: 3
-  spawnerMax: 0
-  spawnerProb: 0
+  spawnerMax: 4
+  spawnerProb: 2
   minBaitLevel: 2
   maxBaitLevel: 2
   moveSpeed: 10
@@ -80,14 +80,14 @@ MonoBehaviour:
   patrolDirXChangeProb: 50
   patrolDirRange: 120
   patrolSpeedDecrease: 2.5
-  hardMinDepth: 125
+  hardMinDepth: 50
   hardMaxDepth: 235
-  hardLeftBound: 100
-  hardRightBound: 1200
-  normalMinDepth: 140
-  normalMaxDepth: 210
-  normalLeftBound: 150
-  normalRightBound: 1000
+  hardLeftBound: 700
+  hardRightBound: 1100
+  normalMinDepth: 75
+  normalMaxDepth: 160
+  normalLeftBound: 850
+  normalRightBound: 1060
 --- !u!1 &2009074355317069152
 GameObject:
   m_ObjectHideFlags: 0
@@ -205,7 +205,7 @@ Transform:
   m_GameObject: {fileID: 5630963324619414601}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -13.98, y: -0.19, z: 0}
+  m_LocalPosition: {x: -13.2, y: -0.9, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

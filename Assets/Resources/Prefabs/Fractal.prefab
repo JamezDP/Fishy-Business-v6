@@ -50,7 +50,6 @@ MonoBehaviour:
   state: 0
   FishMouth: {fileID: 3404477722939099054}
   fishSpriteRenderer: {fileID: 8784663842277889431}
-  gameCamera: {fileID: 0}
 --- !u!114 &5905150338122258333
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67,14 +66,14 @@ MonoBehaviour:
   fishId: 21
   value: 1500
   baitLevel: 10
-  spawnerMax: 1
+  spawnerMax: 0
   spawnerProb: 0.2
   minBaitLevel: 5
   maxBaitLevel: 100
   moveSpeed: 20
   chaseSpeedMult: 1.2
   chaseRadius: 55
-  hookRadius: 5
+  hookRadius: 10
   patrolDirChangeProb: 2
   patrolDirChangeMinTime: 3
   patrolDirChangeMaxTime: 4

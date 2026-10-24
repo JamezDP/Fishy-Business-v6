@@ -14,7 +14,7 @@ public class HookControl : MonoBehaviour
     public float hookHomeRadius = 1f;
 
     public float leftBound = 10f;
-    public float rightBound = 500f;
+    public float rightBound = 450f;
     public float bottomBound = -311f;
 
 
@@ -23,6 +23,7 @@ public class HookControl : MonoBehaviour
     [SerializeField] private GameObject hookHome;
     [SerializeField] private LineRenderer lineRenderer;
     [SerializeField] public GameObject hookSprites;
+    [SerializeField] public RodSwing rod;
 
     [SerializeField] public GameObject shrimp;
 
@@ -42,9 +43,9 @@ public class HookControl : MonoBehaviour
 
             Reel();
 
-            float dist = (hookHome.transform.position - transform.position).magnitude;
+            float dist_squared = (hookHome.transform.position - transform.position).sqrMagnitude;
 
-            if (dist < hookHomeRadius)
+            if (dist_squared < hookHomeRadius * hookHomeRadius)
             {
                 yVel = 0f;
                 transform.position = hookHome.transform.position;
@@ -80,8 +81,17 @@ public class HookControl : MonoBehaviour
     {
         if (Input.GetKey(KeyCode.Space) || snapped)
         {
-            float direction = Mathf.Atan2(hookHome.transform.position.y - transform.position.y, hookHome.transform.position.x - transform.position.x);
-            transform.position += new Vector3(Mathf.Cos(direction), Mathf.Sin(direction), 0) * pullMagnitude * Time.deltaTime;
+            Vector3 direction = hookHome.transform.position - transform.position;
+            direction.z = 0f;
+            direction.Normalize();
+
+
+            if (transform.position.y >= 0 && transform.position.x >= 75 && !snapped) {
+                direction.y = 0f;
+            } 
+
+            transform.position += direction * pullMagnitude * Time.deltaTime;
+
             yVel = 0f;
         }
     }

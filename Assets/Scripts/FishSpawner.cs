@@ -5,7 +5,7 @@ using System.Collections.Generic;
 
 public class FishSpawner : MonoBehaviour
 {
-
+    public static FishSpawner Instance;
     private GameObject[] fishPrefabs;
     private List<int> fishNums = new List<int>();
     private List<FishData> fishDatas = new List<FishData>();
@@ -13,6 +13,10 @@ public class FishSpawner : MonoBehaviour
 
     public float spawnTime = 2f;
 
+    void Awake()
+    {
+        Instance = this;
+    }   
     void Start()
     {
         if (gameCamera == null)
@@ -37,11 +41,15 @@ public class FishSpawner : MonoBehaviour
                 var fishData = fish.GetComponent<FishData>();
                 if (fishData != null)
                 {
-                    fishNums[fishData.fishId] = fishData.spawnerMax;
+                    fishNums[fishData.fishId] = 0;
                     fishDatas[fishData.fishId] = fishData;
-                    for (int i = 0; i < fishData.spawnerMax; i++)
+                    int attempts = 0;
+                    while (fishNums[fishData.fishId] < fishData.spawnerMax && attempts < fishData.spawnerMax * 20)
                     {
-                        SpawnFish(fish, fishData);
+                        attempts++;
+                        if (SpawnFish(fish, fishData)) {
+                        fishNums[fishData.fishId]++;
+                        }
                     }
                 }
             }
@@ -56,19 +64,19 @@ public class FishSpawner : MonoBehaviour
             yield return new WaitForSeconds(spawnTime);
             for (int i = 0; i < fishDatas.Count; i++)
             {
-                if (fishNums[i] < fishDatas[i].spawnerMax)
-                {
-                    if (Random.Range(0f, 100f) < fishDatas[i].spawnerProb && fishNums[i] < fishDatas[i].spawnerMax)
+                if (fishDatas[i] == null) continue;
+                
+                if (fishNums[i] < fishDatas[i].spawnerMax && Random.Range(0f, 100f) < fishDatas[i].spawnerProb)
                     {
-                        SpawnFish(fishDatas[i].gameObject, fishDatas[i]);
-                        fishNums[fishDatas[i].fishId] += 1;
+                        if(SpawnFish(fishDatas[i].gameObject, fishDatas[i])) {
+                            fishNums[i] ++;
+                        }
                     }
-                }
-            }
+             }
         }
     }
 
-    void SpawnFish(GameObject Fish, FishData fishData)
+    bool SpawnFish(GameObject Fish, FishData fishData)
     {
         var spawnX = Random.Range(fishData.normalLeftBound, fishData.normalRightBound);
         var spawnY = Random.Range(fishData.normalMinDepth, fishData.normalMaxDepth);
@@ -83,8 +91,25 @@ public class FishSpawner : MonoBehaviour
                 -spawnY > cameraY - cameraHeight && -spawnY < cameraY + cameraHeight))
             {
                         Instantiate(Fish, new Vector3(spawnX, -spawnY, 0f), Quaternion.identity);
+                        return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+        return false;
+    }
+
+    public void FishRemoved(int fishId)
+    {
+        if (fishId >= 0 && fishId < fishNums.Count)
+        {
+            fishNums[fishId]--;
+            if (fishNums[fishId] < 0)
+            {
+                fishNums[fishId] = 0;
             }
         }
     }
-
 }

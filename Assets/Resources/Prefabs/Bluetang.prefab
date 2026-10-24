@@ -84,9 +84,9 @@ MonoBehaviour:
   hardMaxDepth: 110
   hardLeftBound: 480
   hardRightBound: 500
-  normalMinDepth: 100
-  normalMaxDepth: 105
-  normalLeftBound: 780
+  normalMinDepth: 95
+  normalMaxDepth: 100
+  normalLeftBound: 785
   normalRightBound: 790
 --- !u!1 &8511844190311845250
 GameObject:

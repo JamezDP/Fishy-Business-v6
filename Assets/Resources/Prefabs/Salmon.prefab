@@ -50,7 +50,6 @@ MonoBehaviour:
   state: 0
   FishMouth: {fileID: 6237362131701256783}
   fishSpriteRenderer: {fileID: 7191064450782501658}
-  gameCamera: {fileID: 0}
 --- !u!114 &5981098042401648546
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67,14 +66,14 @@ MonoBehaviour:
   fishId: 9
   value: 16
   baitLevel: 3
-  spawnerMax: 5
+  spawnerMax: 8
   spawnerProb: 1
   minBaitLevel: 2
   maxBaitLevel: 2
   moveSpeed: 10
   chaseSpeedMult: 1
   chaseRadius: 40
-  hookRadius: 5
+  hookRadius: 8
   patrolDirChangeProb: 2
   patrolDirChangeMinTime: 3
   patrolDirChangeMaxTime: 7
@@ -83,12 +82,12 @@ MonoBehaviour:
   patrolSpeedDecrease: 2.5
   hardMinDepth: 100
   hardMaxDepth: 235
-  hardLeftBound: 100
-  hardRightBound: 1200
-  normalMinDepth: 120
-  normalMaxDepth: 210
-  normalLeftBound: 50
-  normalRightBound: 400
+  hardLeftBound: 30
+  hardRightBound: 800
+  normalMinDepth: 115
+  normalMaxDepth: 220
+  normalLeftBound: 30
+  normalRightBound: 550
 --- !u!1 &6776650691593286118
 GameObject:
   m_ObjectHideFlags: 0
@@ -206,7 +205,7 @@ Transform:
   m_GameObject: {fileID: 6831279332298713668}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -14.6, y: -0.84, z: 0}
+  m_LocalPosition: {x: -15.08, y: -0.79, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

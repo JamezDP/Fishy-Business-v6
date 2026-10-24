@@ -265,8 +265,8 @@ MonoBehaviour:
   hardMinDepth: 200
   hardMaxDepth: 280
   hardLeftBound: 400
-  hardRightBound: 1500
+  hardRightBound: 1010
   normalMinDepth: 220
   normalMaxDepth: 260
-  normalLeftBound: 600
-  normalRightBound: 1200
+  normalLeftBound: 700
+  normalRightBound: 900

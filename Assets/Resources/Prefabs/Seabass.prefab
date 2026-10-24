@@ -50,7 +50,6 @@ MonoBehaviour:
   state: 0
   FishMouth: {fileID: 4095307332373552509}
   fishSpriteRenderer: {fileID: 4257534705497906739}
-  gameCamera: {fileID: 0}
 --- !u!114 &6352929141104619814
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -74,7 +73,7 @@ MonoBehaviour:
   moveSpeed: 10
   chaseSpeedMult: 1
   chaseRadius: 40
-  hookRadius: 5
+  hookRadius: 8
   patrolDirChangeProb: 2
   patrolDirChangeMinTime: 3
   patrolDirChangeMaxTime: 7
@@ -82,13 +81,13 @@ MonoBehaviour:
   patrolDirRange: 110
   patrolSpeedDecrease: 2.5
   hardMinDepth: 130
-  hardMaxDepth: 250
+  hardMaxDepth: 280
   hardLeftBound: 300
-  hardRightBound: 1500
-  normalMinDepth: 150
-  normalMaxDepth: 220
-  normalLeftBound: 350
-  normalRightBound: 1200
+  hardRightBound: 1050
+  normalMinDepth: 180
+  normalMaxDepth: 270
+  normalLeftBound: 300
+  normalRightBound: 1000
 --- !u!1 &1741661428048644015
 GameObject:
   m_ObjectHideFlags: 0

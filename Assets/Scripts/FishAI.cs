@@ -1,6 +1,4 @@
-
 using UnityEngine;
-using System;   
 using Random = UnityEngine.Random;
 
 
@@ -16,24 +14,26 @@ public class FishAI : MonoBehaviour {
 
     private FishData fish;
     public fishState state;
-    private int fishDepth;
     private GameObject hook; 
     private HookControl hookVar;
     [SerializeField] private Transform FishMouth;
 
     [SerializeField] private SpriteRenderer fishSpriteRenderer;
+
     private float fishDirection;
     private float fishMagnitude; 
     private bool facingLeft = true;
 
     private float lastDirChangeTime = 0f;
 
-    private float aiUpdateInterval = 0.25f;
+    private float aiUpdateInterval = 0.1f;
     private float nextAIUpdateTime;
 
+    private float chaseDirChangeInterval = 1f;
+    private float nextDirChangeTime;
     private float activeOutCamera = 60f;
 
-    [SerializeField] private Camera gameCamera;
+    private Camera gameCamera;
 
     private void Start() {
         fish = GetComponent<FishData>();
@@ -43,7 +43,7 @@ public class FishAI : MonoBehaviour {
         fishY = transform.position.y;
 
         hook = GameObject.FindWithTag("Hook");
-        hookVar = hook.gameObject.GetComponent<HookControl>();
+        hookVar = hook.GetComponent<HookControl>();
         
         fishDirection = Random.Range(0, 360);
         fishMagnitude = fish.moveSpeed;
@@ -53,6 +53,12 @@ public class FishAI : MonoBehaviour {
         }
 
         facingLeft = Mathf.Abs(Mathf.DeltaAngle(transform.localEulerAngles.y, 0f)) < 90f;
+    }
+
+    private void OnDestroy() {
+    if (fish != null && FishSpawner.Instance != null) {
+        FishSpawner.Instance.FishRemoved(fish.fishId);
+    }
     }
 
     private void Update() {
@@ -83,9 +89,9 @@ public class FishAI : MonoBehaviour {
     private void fishStateUpdate() {
         if (!(state == fishState.hooked)) {
             float dist_mouth_squared = (FishMouth.position - hook.transform.position).sqrMagnitude;
-
+            float dist_body_squared = (transform.position - hook.transform.position).sqrMagnitude;
             if (hookVar.baitLevel <= fish.maxBaitLevel && hookVar.baitLevel >= fish.minBaitLevel) {
-                if (dist_mouth_squared < fish.hookRadius * fish.hookRadius && GameManager.Instance.currentState == GameManager.gameState.fishing) {
+                if ((dist_mouth_squared < fish.hookRadius * fish.hookRadius || dist_body_squared < fish.hookRadius * fish.hookRadius) && GameManager.Instance.currentState == GameManager.gameState.fishing) {
                     if (fish.baitLevel > hookVar.rodStrength)
                     {
                         hookVar.snapped = true;
@@ -111,12 +117,16 @@ public class FishAI : MonoBehaviour {
                         }
                         gameObject.transform.parent = hook.transform;
                         hookVar.hookedFish = gameObject;
-                        gameObject.transform.localEulerAngles = new Vector3 (0f, gameObject.transform.rotation.y, 270f);
-                        gameObject.transform.localPosition = new Vector3(fishX - FishMouth.position.x, fishY - FishMouth.position.y, 0f);
+                        gameObject.transform.localEulerAngles = new Vector3(0f, 0f, 270f);
+                        Vector3 mouthOffset = FishMouth.position - transform.position;
+                        transform.position = new Vector3(hook.transform.position.x - mouthOffset.x, hook.transform.position.y - mouthOffset.y, transform.position.z);
                     }
                 }
-                else if (dist_mouth_squared < fish.chaseRadius * fish.chaseRadius && GameManager.Instance.currentState == GameManager.gameState.fishing) {
+                else if (dist_body_squared < fish.chaseRadius * fish.chaseRadius && GameManager.Instance.currentState == GameManager.gameState.fishing && hookVar.rod.midAir == false) {
                     state = fishState.chase;
+                }
+                else if (state == fishState.chase) {
+                state = fishState.patrol; // return to patrol if hook is out of chase radius
                 }
             }
             /*
@@ -168,8 +178,25 @@ public class FishAI : MonoBehaviour {
                 fishMagnitude = Mathf.Max(0, fishMagnitude - fish.patrolSpeedDecrease * Time.deltaTime);
             }
             else if (state == fishState.chase) {
+
+                float oldDir = fishDirection;
+
                 fishDirection = Mathf.Atan2((hook.transform.position - FishMouth.position).y, (hook.transform.position - FishMouth.position).x) * Mathf.Rad2Deg;
                 fishDirection = Mathf.Repeat(fishDirection, 360f);
+
+                bool oldFacingLeft = oldDir > 90f && oldDir < 270f;
+                bool newFacingLeft = fishDirection > 90f && fishDirection < 270f;
+
+                if (oldFacingLeft != newFacingLeft) {
+
+                    if (Time.time < nextDirChangeTime) {
+                        fishDirection = oldDir;
+                    }
+                    else {
+                        nextDirChangeTime = Time.time + chaseDirChangeInterval;
+                    }
+                }
+
                 fishMagnitude = fish.moveSpeed * fish.chaseSpeedMult;
             } 
             (float xVel, float yVel) = polarToCartesian(fishDirection, fishMagnitude);

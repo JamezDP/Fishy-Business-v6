@@ -6,7 +6,7 @@ public class Shop : MonoBehaviour
 
 {
     private HookControl hook;
-    private int money;
+    public int money;
     [SerializeField] public GameObject shopUI;
     public GameObject UpgradeUI;
     public GameObject titleScreen;
@@ -22,7 +22,7 @@ public class Shop : MonoBehaviour
     void Start()
     {
         hook = GameObject.FindWithTag("Hook").GetComponent<HookControl>();
-        
+
         titleScreen.SetActive(true);
         shopUI.SetActive(false);
         UpgradeUI.SetActive(false);
@@ -97,7 +97,7 @@ public class Shop : MonoBehaviour
         GameManager.Instance.currentState = GameManager.gameState.idle;
         titleScreen.SetActive(false);
     }
-    private async void addMoney (int amount)
+    public async void addMoney (int amount)
     {
         money += amount;
         moneyOverlay.SetActive(true);
@@ -105,6 +105,17 @@ public class Shop : MonoBehaviour
         AddedMoneyText.GetComponent<TMPro.TextMeshProUGUI>().text = "+" + amount.ToString();
         AddedMoneyText.SetActive(true);
         PostTutorialInstructions.SetActive(true);
+        await Task.Delay((int)(1f * 1000));
+        AddedMoneyText.SetActive(false);
+    }
+
+    public async void subtractMoney (int amount)
+    {
+        money -= amount;
+        moneyOverlay.SetActive(true);
+        MoneyAmountText.GetComponent<TMPro.TextMeshProUGUI>().text = money.ToString();
+        AddedMoneyText.GetComponent<TMPro.TextMeshProUGUI>().text = "-" + amount.ToString();
+        AddedMoneyText.SetActive(true);
         await Task.Delay((int)(1f * 1000));
         AddedMoneyText.SetActive(false);
     }
