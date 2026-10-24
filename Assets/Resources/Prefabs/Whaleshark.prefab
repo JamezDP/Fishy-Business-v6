@@ -255,7 +255,7 @@ MonoBehaviour:
   moveSpeed: 12
   chaseSpeedMult: 1.2
   chaseRadius: 45
-  hookRadius: 12
+  hookRadius: 20
   patrolDirChangeProb: 2
   patrolDirChangeMinTime: 3
   patrolDirChangeMaxTime: 7
@@ -269,4 +269,4 @@ MonoBehaviour:
   normalMinDepth: 190
   normalMaxDepth: 250
   normalLeftBound: 625
-  normalRightBound: 700
+  normalRightBound: 675
