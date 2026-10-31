@@ -810,6 +810,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f969f1ec2d03340dab37f477dd298afa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishAI
+  audioManager: {fileID: 1934148826}
   state: 0
   FishMouth: {fileID: 1844133813}
   fishSpriteRenderer: {fileID: 1691583377}
@@ -1209,6 +1210,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f969f1ec2d03340dab37f477dd298afa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishAI
+  audioManager: {fileID: 1934148826}
   state: 0
   FishMouth: {fileID: 206384446}
   fishSpriteRenderer: {fileID: 967818529}
@@ -14406,7 +14408,7 @@ MonoBehaviour:
   snapped: 0
   maxYVel: 20
   pullMagnitude: 45
-  gravity: 15
+  gravity: 20
   hookHomeRadius: 1
   leftBound: 10
   rightBound: 100
@@ -16345,6 +16347,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f969f1ec2d03340dab37f477dd298afa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishAI
+  audioManager: {fileID: 1934148826}
   state: 0
   FishMouth: {fileID: 78753799}
   fishSpriteRenderer: {fileID: 532650264}
@@ -16399,6 +16402,7 @@ MonoBehaviour:
   rodClip: {fileID: 8300000, guid: 22ed682e0ae164812b7f6bb8f97706f7, type: 3}
   bellClip: {fileID: 8300000, guid: ce21247d148354056ad1d75f2a779e50, type: 3}
   coinClip: {fileID: 8300000, guid: 966f1b87034604278b6143cb8ad1c164, type: 3}
+  chompClip: {fileID: 8300000, guid: 7701e0b81528646dfb644a92e5c61917, type: 3}
 --- !u!82 &1934148827
 AudioSource:
   m_ObjectHideFlags: 0

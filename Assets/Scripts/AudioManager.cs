@@ -8,6 +8,7 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip rodClip;
     [SerializeField] private AudioClip bellClip;
     [SerializeField] private AudioClip coinClip;
+    [SerializeField] private AudioClip chompClip;
     private int currentSong = 0;
     private float changeSpeed = 3f;
 
@@ -49,4 +50,5 @@ public class AudioManager : MonoBehaviour
     public void playSoundRod () {audioSource.PlayOneShot(rodClip); }
     public void playSoundBell () {audioSource.PlayOneShot(bellClip); }
     public void playSoundCoin () {audioSource.PlayOneShot(coinClip); }
+    public void playSoundChomp () {audioSource.PlayOneShot(chompClip); }
 }

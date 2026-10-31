@@ -9,9 +9,9 @@ public class FishAI : MonoBehaviour {
         hooked
     }
 
+    [SerializeField] public  AudioManager audioManager;
     private float fishX;
     private float fishY;
-
     private FishData fish;
     public fishState state;
     private GameObject hook; 
@@ -39,6 +39,7 @@ public class FishAI : MonoBehaviour {
         fish = GetComponent<FishData>();
         state = fishState.patrol;
 
+        audioManager = FindFirstObjectByType<AudioManager>();
         fishX = transform.position.x;
         fishY = transform.position.y;
 
@@ -108,6 +109,7 @@ public class FishAI : MonoBehaviour {
                     }
                     else {
                         state = fishState.hooked;
+                        audioManager.playSoundChomp();
                         hookVar.baitLevel = fish.baitLevel;
                         if (hookVar.hookedFish == hookVar.shrimp)
                         {
