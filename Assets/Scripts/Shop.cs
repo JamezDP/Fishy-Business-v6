@@ -1,4 +1,4 @@
-using System.Threading.Tasks;
+using System.Collections;
 using UnityEngine;
 
 
@@ -111,7 +111,7 @@ public class Shop : MonoBehaviour
         GameManager.Instance.currentState = GameManager.gameState.idle;
         titleScreen.SetActive(false);
     }
-    public async void addMoney (int amount)
+    public void addMoney (int amount)
     {
         audioManager.playSoundCoin();
         money += amount;
@@ -120,11 +120,10 @@ public class Shop : MonoBehaviour
         AddedMoneyText.GetComponent<TMPro.TextMeshProUGUI>().text = "+" + amount.ToString();
         AddedMoneyText.SetActive(true);
         PostTutorialInstructions.SetActive(true);
-        await Task.Delay((int)(1f * 1000));
-        AddedMoneyText.SetActive(false);
+        StartCoroutine(HideAddedMoneyText());
     }
 
-    public async void subtractMoney (int amount)
+    public void subtractMoney (int amount)
     {
         audioManager.playSoundCoin();
         money -= amount;
@@ -132,7 +131,13 @@ public class Shop : MonoBehaviour
         MoneyAmountText.GetComponent<TMPro.TextMeshProUGUI>().text = money.ToString();
         AddedMoneyText.GetComponent<TMPro.TextMeshProUGUI>().text = "-" + amount.ToString();
         AddedMoneyText.SetActive(true);
-        await Task.Delay((int)(1f * 1000));
+        StartCoroutine(HideAddedMoneyText());
+    }
+
+    private IEnumerator HideAddedMoneyText()
+    {
+        yield return new WaitForSeconds(1f);
         AddedMoneyText.SetActive(false);
     }
+
 }
