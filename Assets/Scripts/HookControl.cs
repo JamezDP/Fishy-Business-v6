@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class HookControl : MonoBehaviour
 {
+    [SerializeField] private AudioManager audioManager;
     public int baitLevel = 1;
     public int rodStrength = 2;
     public bool snapped = false;
@@ -45,11 +46,22 @@ public class HookControl : MonoBehaviour
 
             float dist_squared = (hookHome.transform.position - transform.position).sqrMagnitude;
 
+            if (transform.position.y>-50) {
+                    audioManager.updateChangeSpeed(3f);
+                    audioManager.updateSong(0);
+            }
+             if (transform.position.y<-75) {
+                    audioManager.updateChangeSpeed(3f);
+                    audioManager.updateSong(1);
+             }
+
             if (dist_squared < hookHomeRadius * hookHomeRadius)
             {
                 yVel = 0f;
                 transform.position = hookHome.transform.position;
                 GameManager.Instance.currentState = GameManager.gameState.idle;
+                audioManager.updateChangeSpeed(1f);
+                audioManager.updateSong(0);
                 if (snapped)
                 {
                     snapped = false;
@@ -57,6 +69,7 @@ public class HookControl : MonoBehaviour
                     baitLevel = 1;
                     shrimp.SetActive(true);
                     hookedFish = shrimp;
+
                 }
             }
             transform.position += new Vector3(0, yVel, 0) * Time.deltaTime;

@@ -38,13 +38,14 @@ public class RodSwing : MonoBehaviour
                 midAir = false;
                 strength = 0;
                 GameManager.Instance.currentState = GameManager.gameState.fishing;
-
             }
         } else
         {
             if (GameManager.Instance.currentState == GameManager.gameState.idle && Input.GetKeyDown(KeyCode.Space))
             {
                 GameManager.Instance.currentState = GameManager.gameState.casting;
+                audioManager.updateChangeSpeed(1f);
+                audioManager.updateSong(0);
                 strength += Time.deltaTime * 120;
                 rodAngle+=60f * Time.deltaTime;
             }

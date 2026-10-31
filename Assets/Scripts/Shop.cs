@@ -64,6 +64,8 @@ public class Shop : MonoBehaviour
         if (GameManager.Instance.currentState == GameManager.gameState.idle && Input.GetKeyDown(KeyCode.E))
         {
             GameManager.Instance.currentState = GameManager.gameState.selling;
+            audioManager.updateChangeSpeed(0.5f);
+            audioManager.updateSong(2);
             shopUI.SetActive(true);
         }
         else if (GameManager.Instance.currentState == GameManager.gameState.selling && (Input.GetKeyDown(KeyCode.E)|| Input.GetKeyDown(KeyCode.Escape)))
@@ -76,6 +78,8 @@ public class Shop : MonoBehaviour
         if (GameManager.Instance.currentState == GameManager.gameState.idle && Input.GetKeyDown(KeyCode.Tab))
         {
             GameManager.Instance.currentState = GameManager.gameState.selling;
+            audioManager.updateChangeSpeed(0.5f);
+            audioManager.updateSong(2);
             UpgradeUI.SetActive(true);
         }
         else if (GameManager.Instance.currentState == GameManager.gameState.selling && (Input.GetKeyDown(KeyCode.Tab) || Input.GetKeyDown(KeyCode.Escape)))
