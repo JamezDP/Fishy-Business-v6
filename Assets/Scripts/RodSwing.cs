@@ -101,6 +101,8 @@ public class RodSwing : MonoBehaviour
         else if (bought[1] == true)
         {
             Debug.Log("Rod 2 purchased again!");
+        shop.coin2.SetActive(false);
+        shop.text2.GetComponent<TMPro.TextMeshProUGUI>().text = "(Owned)\nAverage Rod";
         rodSprites.transform.GetChild(0).gameObject.SetActive(false);
         rodSprites.transform.GetChild(1).gameObject.SetActive(true);
         rodSprites.transform.GetChild(2).gameObject.SetActive(false);
@@ -115,6 +117,8 @@ public class RodSwing : MonoBehaviour
         else
         {
             Debug.Log("Rod 2 purchased!");
+        shop.coin2.SetActive(false);
+        shop.text2.GetComponent<TMPro.TextMeshProUGUI>().text = "(Owned)\nAverage Rod";
         rodSprites.transform.GetChild(0).gameObject.SetActive(false);
         rodSprites.transform.GetChild(1).gameObject.SetActive(true);
         rodSprites.transform.GetChild(2).gameObject.SetActive(false);
@@ -140,6 +144,8 @@ public class RodSwing : MonoBehaviour
         else if (bought[2] == true)
         {
             Debug.Log("Rod 3 purchased again!");
+        shop.coin3.SetActive(false);
+        shop.text3.GetComponent<TMPro.TextMeshProUGUI>().text = "(Owned)\nGood Rod";
         rodSprites.transform.GetChild(0).gameObject.SetActive(false);
         rodSprites.transform.GetChild(1).gameObject.SetActive(false);
         rodSprites.transform.GetChild(2).gameObject.SetActive(true);
@@ -154,6 +160,8 @@ public class RodSwing : MonoBehaviour
         else
         {
             Debug.Log("Rod 3 purchased!");
+        shop.coin3.SetActive(false);
+        shop.text3.GetComponent<TMPro.TextMeshProUGUI>().text = "(Owned)\nGood Rod";
         rodSprites.transform.GetChild(0).gameObject.SetActive(false);
         rodSprites.transform.GetChild(1).gameObject.SetActive(false);
         rodSprites.transform.GetChild(2).gameObject.SetActive(true);
@@ -179,6 +187,8 @@ public class RodSwing : MonoBehaviour
         else if (bought[3] == true)
         {
             Debug.Log("Rod 4 purchased again!");
+        shop.coin4.SetActive(false);
+        shop.text4.GetComponent<TMPro.TextMeshProUGUI>().text = "(Owned)\nSuper Rod";
         rodSprites.transform.GetChild(0).gameObject.SetActive(false);
         rodSprites.transform.GetChild(1).gameObject.SetActive(false);
         rodSprites.transform.GetChild(2).gameObject.SetActive(false);
@@ -193,6 +203,8 @@ public class RodSwing : MonoBehaviour
         else
         {
             Debug.Log("Rod 4 purchased!");
+        shop.coin4.SetActive(false);
+        shop.text4.GetComponent<TMPro.TextMeshProUGUI>().text = "(Owned)\nSuper Rod";
         rodSprites.transform.GetChild(0).gameObject.SetActive(false);
         rodSprites.transform.GetChild(1).gameObject.SetActive(false);
         rodSprites.transform.GetChild(2).gameObject.SetActive(false);
@@ -218,6 +230,8 @@ public class RodSwing : MonoBehaviour
         else if (bought[4] == true)
         {
             Debug.Log("Rod 5 purchased again!");
+        shop.coin5.SetActive(false);
+        shop.text5.GetComponent<TMPro.TextMeshProUGUI>().text = "(Owned)\nMega Rod";
         rodSprites.transform.GetChild(0).gameObject.SetActive(false);
         rodSprites.transform.GetChild(1).gameObject.SetActive(false);
         rodSprites.transform.GetChild(2).gameObject.SetActive(false);
@@ -232,6 +246,8 @@ public class RodSwing : MonoBehaviour
         else
         {
             Debug.Log("Rod 5 purchased!");
+        shop.coin5.SetActive(false);
+        shop.text5.GetComponent<TMPro.TextMeshProUGUI>().text = "(Owned)\nMega Rod";
         rodSprites.transform.GetChild(0).gameObject.SetActive(false);
         rodSprites.transform.GetChild(1).gameObject.SetActive(false);
         rodSprites.transform.GetChild(2).gameObject.SetActive(false);

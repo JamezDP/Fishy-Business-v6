@@ -995,7 +995,7 @@ GameObject:
   - component: {fileID: 173284508}
   - component: {fileID: 173284507}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: Text 5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1897,7 +1897,7 @@ GameObject:
   - component: {fileID: 379546974}
   - component: {fileID: 379546973}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: Text 4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4714,6 +4714,14 @@ MonoBehaviour:
   IdleInstructions: {fileID: 260751992}
   PostTutorialInstructions: {fileID: 454658893}
   SellInstructions: {fileID: 2100144231}
+  coin2: {fileID: 1639959860}
+  coin3: {fileID: 1418893236}
+  coin4: {fileID: 1214163491}
+  coin5: {fileID: 1110548153}
+  text2: {fileID: 1447306017}
+  text3: {fileID: 1352157634}
+  text4: {fileID: 379546971}
+  text5: {fileID: 173284505}
 --- !u!1 &638894089
 GameObject:
   m_ObjectHideFlags: 0
@@ -6429,7 +6437,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 2, y: -5.9999847}
+  m_AnchoredPosition: {x: 2, y: -6}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &842222249
@@ -8796,7 +8804,7 @@ GameObject:
   - component: {fileID: 1110548156}
   - component: {fileID: 1110548155}
   m_Layer: 5
-  m_Name: Coin (3)
+  m_Name: Coin 5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9474,7 +9482,7 @@ GameObject:
   - component: {fileID: 1214163494}
   - component: {fileID: 1214163493}
   m_Layer: 5
-  m_Name: Coin (2)
+  m_Name: Coin 4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10427,7 +10435,7 @@ GameObject:
   - component: {fileID: 1352157637}
   - component: {fileID: 1352157636}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: Text 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11097,7 +11105,7 @@ GameObject:
   - component: {fileID: 1418893239}
   - component: {fileID: 1418893238}
   m_Layer: 5
-  m_Name: Coin (1)
+  m_Name: Coin 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11399,7 +11407,7 @@ GameObject:
   - component: {fileID: 1447306020}
   - component: {fileID: 1447306019}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: Text 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13294,7 +13302,7 @@ GameObject:
   - component: {fileID: 1639959863}
   - component: {fileID: 1639959862}
   m_Layer: 5
-  m_Name: Coin
+  m_Name: Coin 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17565,7 +17573,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2051901915
 RectTransform:
   m_ObjectHideFlags: 0

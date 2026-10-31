@@ -17,6 +17,15 @@ public class Shop : MonoBehaviour
     public GameObject IdleInstructions;
     public GameObject PostTutorialInstructions;
     public GameObject SellInstructions;
+    public GameObject coin2;
+    public GameObject coin3;
+    public GameObject coin4;
+    public GameObject coin5;
+    public GameObject text2;
+    public GameObject text3;
+    public GameObject text4;
+    public GameObject text5;
+
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
